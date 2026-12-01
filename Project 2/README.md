@@ -13,7 +13,7 @@ whether any of it helps an object detector.
 The report is [`Project 2 Report IEEE.ipynb`](Project%202%20Report%20IEEE.ipynb)
 (PDF: [`Project_2_Report_IEEE.pdf`](Project_2_Report_IEEE.pdf)), and the demo video is
 https://youtu.be/nVpjgJC9rr0. Every number in the report comes from `project2_checks.json` and
-`results2.json`, which the scripts below write.
+[`results2.json`](results2.json), which the scripts below write.
 
 ## Method
 
