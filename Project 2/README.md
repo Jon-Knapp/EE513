@@ -1,16 +1,19 @@
 # Project 2: An image signal processor from raw for the iPhone 16 Pro Max main camera
 
 EE 513 (Intro to Image Processing), Portland State University, Fall 2026.
+Back to the [repository overview](../README.md).
 
-**The problem.** A phone turns every raw frame into a picture in a few milliseconds, through a
-pipeline tuned by a large team. This project builds that pipeline from scratch for the camera I
+**The problem.** A phone turns every raw frame into a picture fast enough to record 4K video at
+120 frames/s, through a pipeline tuned by a large team. This project builds that pipeline from scratch for the camera I
 characterized in Project 1. It uses that project's measured constants and measures what each stage
 contributes against ground truth from the camera itself. A learned denoiser, trained only on
 synthetic noise from the measured noise model, replaces the classical one. The project then checks
 whether any of it helps an object detector.
 
-The report is `Project 2 Report IEEE.ipynb`. Every number in it comes from `project2_checks.json`
-and `results2.json`, which the scripts below write.
+The report is [`Project 2 Report IEEE.ipynb`](Project%202%20Report%20IEEE.ipynb)
+(PDF: [`Project_2_Report_IEEE.pdf`](Project_2_Report_IEEE.pdf)), and the demo video is
+https://youtu.be/nVpjgJC9rr0. Every number in the report comes from `project2_checks.json` and
+`results2.json`, which the scripts below write.
 
 ## Method
 
@@ -41,7 +44,7 @@ and `results2.json`, which the scripts below write.
 | Learned − NLM on *synthetic* noise, ISO 50 / 200 / 2500 | +1.10 / −0.24 / −0.70 dB |
 | ONNX learned stage, one 12 MP frame: Ryzen 7 5800X CPU / RX 7900 XT GPU (DirectML) | 717 ± 9 ms / 34.5 ± 0.3 ms |
 | Full pipeline, one 12 MP frame (learned / NLM denoiser), same CPU | 4.4 s / 13.2 s |
-| INT8 quantized denoiser (beyond the spec): PSNR cost vs float at ISO 50 / 200 / 2500 | see `results2.json` `_note_quantization` and report Sec. VI |
+| INT8 quantized denoiser (beyond the spec): PSNR cost vs float at ISO 50 / 200 / 2500 | 0.40 / 0.25 / 0.17 dB (0.20 / 0.17 / 0.11 with float first and last layers); 1.57× faster on the CPU, 215 kB → 70 kB |
 
 See `results2.json` for every value with its uncertainty, and the report for the detector results.
 
@@ -68,6 +71,6 @@ LED white sheet in `Project 1/Homework 4 Image Captures/LED/`.
 | `p2_partC.py` | ONNX latency, end-to-end timing, detector comparison (Fig. 4) |
 | `p2_quant.py` | INT8 quantization of the ONNX denoiser: quality on the held-out pairs and CPU latency |
 | `make_results2.py` | `results2.json` from `project2_checks.json` |
-| `fill_report.py` | writes the measured numbers into the report notebook |
+| `fill_report.py` | wrote the measured numbers into the first draft of the report; the submitted report was edited after it, so rerunning it would undo those edits |
 | `demo.py` | runs the pipeline on one DNG with live stage timings and a before/after of one stage (the demo video) |
 | `tests/` | 28 known-answer tests (`pytest -q tests`) |
