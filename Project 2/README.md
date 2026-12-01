@@ -50,6 +50,8 @@ See `results2.json` for every value with its uncertainty, and the report for the
 
 ## Reproduce (one command)
 
+Requires [uv](https://docs.astral.sh/uv/) and the raw captures (next section). From the repository root:
+
 ```
 uv sync --group learning
 uv pip install ultralytics colour-demosaicing   # detector (Part C) and one cross-check test; not in the lock file
@@ -58,9 +60,37 @@ uv run python reproduce.py          # tests, Part A, B (training), diagnosis, C,
 uv run python reproduce.py --fast   # reuse models/denoiser_seed*.pt instead of training
 ```
 
-The DNG captures are not in git (`*.DNG` is ignored). The scripts expect them in
-`Project 2/Project 2 Captures/` (`Bursts/ISO */`, `Dark Frames/`, `Detector/`), and the Project 1
-LED white sheet in `Project 1/Homework 4 Image Captures/LED/`.
+## Raw data
+
+The DNGs are not in git (`*.DNG` is in `.gitignore`). They are on this repository's
+[Project 2 Captures release](https://github.com/Jon-Knapp/EE513/releases/tag/project2-data):
+
+- `Project2-captures.zip` (1.13 GB, 108 files): the three bursts, the dark frames, and the 10
+  detector scenes as DNG plus the phone's JPEG. Everything the default run needs.
+- `Project2-generated.zip` (226 MB, optional): the aligned-burst and dark-frame cache that
+  `p2_partA.py` otherwise rebuilds, `demo.py`'s output for IMG_1878, and the full-resolution
+  ISO 50 rendering.
+
+Unzip both into `Project 2/` (on Windows, remove the extra folder name that "Extract All" suggests),
+so that these folders exist:
+
+```
+Project 2/Project 2 Captures/Bursts/ISO 50/      32 frames, 1/15 s (IMG_1368-1399), a static textbook cover
+Project 2/Project 2 Captures/Bursts/ISO 200/     16 frames, 1/60 s (IMG_1325-1340), same scene
+Project 2/Project 2 Captures/Bursts/ISO 2500/    16 frames, 1/125 s (IMG_1292-1307), same scene
+Project 2/Project 2 Captures/Dark Frames/        24 frames, 8 at each burst's ISO and shutter speed
+Project 2/Project 2 Captures/Detector/           10 scenes, ISO 125-12500, DNG + JPEG from one shutter press
+Project 2/cache/, Project 2/demo_out/            from Project2-generated.zip (optional)
+```
+
+The lens-shading and dead-pixel steps also read the Project 1 LED white sheet,
+`Project 1/Homework 4 Image Captures/LED/white.DNG`, which is in `homework-captures.zip` on the
+[Homework Captures release](https://github.com/Jon-Knapp/EE513/releases/tag/captures-homework)
+(see the [Project 1 README](../Project%201/README.md#raw-data)). All captures are Bayer DNGs from
+ProCamera 27.0.1 on the main camera, every file passes the course's `lens_id` same-camera check,
+and the SHA-256 of each zip is on its release page.
+
+## Files
 
 | File | Does |
 |---|---|

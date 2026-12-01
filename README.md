@@ -37,7 +37,7 @@ uv sync --group learning   # adds PyTorch and ONNX Runtime for Project 2
 ```
 
 Project 2 also needs `uv pip install ultralytics colour-demosaicing` (see its README). Raw captures
-are not in git (`*.DNG` is ignored). Project 1's are on the
+are not in git (`*.DNG` is ignored). Project 1's and Project 2's are on the
 [Releases](https://github.com/Jon-Knapp/EE513/releases) page, and each project's README says where
 its captures go.
 
