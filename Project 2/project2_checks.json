@@ -1,0 +1,7673 @@
+{
+  "constants": {
+    "saturation_dn": 3940.0,
+    "black_dn_file": 528.0,
+    "wb_gains": [
+      1.3655,
+      1.0,
+      3.5293
+    ],
+    "wb_gains_note": "ColorChecker gains are valid under the Project 1 LED only; every scene here uses the DNG's as-shot neutral as gains, with the Project 1 matrix carried over (as in Project 1 items 11-12)",
+    "ccm_cam_to_xyz": [
+      [
+        1.227,
+        1.1585,
+        0.1343
+      ],
+      [
+        0.033,
+        2.8268,
+        -0.2076
+      ],
+      [
+        0.0941,
+        -1.3918,
+        3.4595
+      ]
+    ],
+    "ccm_cam_to_srgb": [
+      [
+        1.412306010006787,
+        -0.09695690197948857,
+        -0.35470281560591205
+      ],
+      [
+        -0.4277837779579219,
+        1.5971964118844733,
+        -0.15591036065153463
+      ],
+      [
+        0.08029315472815024,
+        -0.950072034284745,
+        1.854550180634945
+      ]
+    ],
+    "flat_field": "Project 1 HW4 LED white sheet, quarter resolution, Gaussian sigma 1% of width, per channel / center",
+    "flat_corner_over_center_rgb": [
+      0.3034,
+      0.3159,
+      0.3214
+    ]
+  },
+  "darks": {
+    "50": {
+      "files": [
+        "IMG_1700.DNG",
+        "IMG_1701.DNG",
+        "IMG_1702.DNG",
+        "IMG_1703.DNG",
+        "IMG_1704.DNG",
+        "IMG_1705.DNG",
+        "IMG_1706.DNG",
+        "IMG_1707.DNG"
+      ],
+      "n_frames": 8,
+      "exposure_s": 0.06666666666666667,
+      "black_dn_per_site": {
+        "B0": 527.3625093990142,
+        "G1": 527.5070559449667,
+        "G2": 527.5073929480164,
+        "R3": 527.3866719189605
+      },
+      "black_dn_mean": 527.4409075527394,
+      "read_noise_dn": 1.7542954684263323,
+      "hot_pixels": 73,
+      "hot_threshold_k_sigma": 8.0
+    },
+    "200": {
+      "files": [
+        "IMG_1659.DNG",
+        "IMG_1660.DNG",
+        "IMG_1661.DNG",
+        "IMG_1662.DNG",
+        "IMG_1663.DNG",
+        "IMG_1664.DNG",
+        "IMG_1665.DNG",
+        "IMG_1666.DNG"
+      ],
+      "n_frames": 8,
+      "exposure_s": 0.016666666666666666,
+      "black_dn_per_site": {
+        "B0": 527.3883155162142,
+        "G1": 527.4169330540858,
+        "G2": 527.4556280411471,
+        "R3": 527.4579794350225
+      },
+      "black_dn_mean": 527.4297140116174,
+      "read_noise_dn": 2.465108161150379,
+      "hot_pixels": 1854,
+      "hot_threshold_k_sigma": 8.0
+    },
+    "2500": {
+      "files": [
+        "IMG_1577.DNG",
+        "IMG_1578.DNG",
+        "IMG_1579.DNG",
+        "IMG_1580.DNG",
+        "IMG_1581.DNG",
+        "IMG_1582.DNG",
+        "IMG_1583.DNG",
+        "IMG_1584.DNG"
+      ],
+      "n_frames": 8,
+      "exposure_s": 0.008,
+      "black_dn_per_site": {
+        "B0": 527.3889845193479,
+        "G1": 527.4017606174414,
+        "G2": 527.4444760205394,
+        "R3": 527.5218447525615
+      },
+      "black_dn_mean": 527.4392664774725,
+      "read_noise_dn": 3.625882910623613,
+      "hot_pixels": 1564,
+      "hot_threshold_k_sigma": 8.0
+    },
+    "dead_pixels_from_led_white": 0
+  },
+  "bursts": {
+    "50": {
+      "files": [
+        "IMG_1368.DNG",
+        "IMG_1369.DNG",
+        "IMG_1370.DNG",
+        "IMG_1371.DNG",
+        "IMG_1372.DNG",
+        "IMG_1373.DNG",
+        "IMG_1374.DNG",
+        "IMG_1375.DNG",
+        "IMG_1376.DNG",
+        "IMG_1377.DNG",
+        "IMG_1378.DNG",
+        "IMG_1379.DNG",
+        "IMG_1380.DNG",
+        "IMG_1381.DNG",
+        "IMG_1382.DNG",
+        "IMG_1383.DNG",
+        "IMG_1384.DNG",
+        "IMG_1385.DNG",
+        "IMG_1386.DNG",
+        "IMG_1387.DNG",
+        "IMG_1388.DNG",
+        "IMG_1389.DNG",
+        "IMG_1390.DNG",
+        "IMG_1391.DNG",
+        "IMG_1392.DNG",
+        "IMG_1393.DNG",
+        "IMG_1394.DNG",
+        "IMG_1395.DNG",
+        "IMG_1396.DNG",
+        "IMG_1397.DNG",
+        "IMG_1398.DNG",
+        "IMG_1399.DNG"
+      ],
+      "n_frames": 32,
+      "iso": 50,
+      "exposure_s": 0.06666666666666667,
+      "lens": "iPhone 16 Pro Max back camera 6.765mm f/1.78",
+      "cfa": "BGGR",
+      "software": "ProCamera 27.0.1",
+      "as_shot_gains": [
+        2.12548828125,
+        1.0,
+        2.705322265625
+      ],
+      "max_shift_px": 0.47461444075365766,
+      "median_shift_px": 0.28140878723753227
+    },
+    "200": {
+      "files": [
+        "IMG_1325.DNG",
+        "IMG_1326.DNG",
+        "IMG_1327.DNG",
+        "IMG_1328.DNG",
+        "IMG_1329.DNG",
+        "IMG_1330.DNG",
+        "IMG_1331.DNG",
+        "IMG_1332.DNG",
+        "IMG_1333.DNG",
+        "IMG_1334.DNG",
+        "IMG_1335.DNG",
+        "IMG_1336.DNG",
+        "IMG_1337.DNG",
+        "IMG_1338.DNG",
+        "IMG_1339.DNG",
+        "IMG_1340.DNG"
+      ],
+      "n_frames": 16,
+      "iso": 200,
+      "exposure_s": 0.016666666666666666,
+      "lens": "iPhone 16 Pro Max back camera 6.765mm f/1.78",
+      "cfa": "BGGR",
+      "software": "ProCamera 27.0.1",
+      "as_shot_gains": [
+        2.20751953125,
+        1.0,
+        2.66796875
+      ],
+      "max_shift_px": 0.35838256480202524,
+      "median_shift_px": 0.1702235142613818
+    },
+    "2500": {
+      "files": [
+        "IMG_1292.DNG",
+        "IMG_1293.DNG",
+        "IMG_1294.DNG",
+        "IMG_1295.DNG",
+        "IMG_1296.DNG",
+        "IMG_1297.DNG",
+        "IMG_1298.DNG",
+        "IMG_1299.DNG",
+        "IMG_1300.DNG",
+        "IMG_1301.DNG",
+        "IMG_1302.DNG",
+        "IMG_1303.DNG",
+        "IMG_1304.DNG",
+        "IMG_1305.DNG",
+        "IMG_1306.DNG",
+        "IMG_1307.DNG"
+      ],
+      "n_frames": 16,
+      "iso": 2500,
+      "exposure_s": 0.008,
+      "lens": "iPhone 16 Pro Max back camera 6.765mm f/1.78",
+      "cfa": "BGGR",
+      "software": "ProCamera 27.0.1",
+      "as_shot_gains": [
+        2.218505859375,
+        1.0,
+        2.53271484375
+      ],
+      "max_shift_px": 0.4260438994384216,
+      "median_shift_px": 0.26846073161432077
+    }
+  },
+  "burst_noise": {
+    "50": {
+      "single_frame_sigma_dn": [
+        19.91877376195633,
+        9.337388826607254
+      ],
+      "reference_residual_sigma_dn": [
+        3.5211749999999995,
+        1.6506327394673723
+      ],
+      "reference_residual_fraction_of_full_scale": 0.00103182828622459,
+      "reduction_db": 15.051499783199061,
+      "mean_signal_dn": 1230.917152980743
+    },
+    "200": {
+      "single_frame_sigma_dn": [
+        27.257269358466555,
+        5.156788149153502
+      ],
+      "reference_residual_sigma_dn": [
+        6.814317339616639,
+        1.2891970372883754
+      ],
+      "reference_residual_fraction_of_full_scale": 0.0019968284221413505,
+      "reduction_db": 12.041199826559248,
+      "mean_signal_dn": 1186.547236878917
+    },
+    "2500": {
+      "single_frame_sigma_dn": [
+        42.982617065274184,
+        6.815325300178268
+      ],
+      "reference_residual_sigma_dn": [
+        10.745654266318546,
+        1.703831325044567
+      ],
+      "reference_residual_fraction_of_full_scale": 0.0031488536338008617,
+      "reduction_db": 12.041199826559248,
+      "mean_signal_dn": 1171.0590777759357
+    }
+  },
+  "demosaic": [
+    {
+      "iso": 50,
+      "reference": "averaged burst",
+      "method": "bilinear",
+      "wb": "wb_before",
+      "psnr_db": [
+        41.83783208969052,
+        1.0430982009901548
+      ],
+      "ssim": [
+        0.9805791189815188,
+        0.022955836796963357
+      ],
+      "n_tiles": 46
+    },
+    {
+      "iso": 50,
+      "reference": "averaged burst",
+      "method": "mhc",
+      "wb": "wb_before",
+      "psnr_db": [
+        41.73161194818477,
+        1.0217666379175034
+      ],
+      "ssim": [
+        0.9748341539374357,
+        0.03043459115050705
+      ],
+      "n_tiles": 46
+    },
+    {
+      "iso": 50,
+      "reference": "averaged burst",
+      "method": "bilinear",
+      "wb": "wb_after",
+      "psnr_db": [
+        41.83783208969052,
+        1.0430982009901548
+      ],
+      "ssim": [
+        0.9805791189815243,
+        0.022955836796968918
+      ],
+      "n_tiles": 46
+    },
+    {
+      "iso": 50,
+      "reference": "averaged burst",
+      "method": "mhc",
+      "wb": "wb_after",
+      "psnr_db": [
+        40.84962607051159,
+        1.0782606771282928
+      ],
+      "ssim": [
+        0.9690004411657299,
+        0.03874280210644268
+      ],
+      "n_tiles": 46
+    },
+    {
+      "iso": 50,
+      "reference": "averaged burst",
+      "method": "mhc_minus_bilinear",
+      "wb": "wb_before",
+      "psnr_db": [
+        -0.10622014150575154,
+        0.1691279530735566
+      ],
+      "frac_tiles_mhc_better": 0.45652173913043476
+    },
+    {
+      "iso": 50,
+      "reference": "averaged burst",
+      "method": "mhc_wb_before_minus_after",
+      "wb": "",
+      "psnr_db": [
+        0.8819858776731806,
+        0.10212047565333796
+      ]
+    },
+    {
+      "iso": 50,
+      "reference": "single frame",
+      "method": "bilinear",
+      "wb": "wb_before",
+      "psnr_db": [
+        40.6248723570096,
+        0.8695517201713667
+      ],
+      "ssim": [
+        0.9656085492278451,
+        0.02558713832253142
+      ],
+      "n_tiles": 46
+    },
+    {
+      "iso": 50,
+      "reference": "single frame",
+      "method": "mhc",
+      "wb": "wb_before",
+      "psnr_db": [
+        40.12975744842544,
+        0.8116602904675946
+      ],
+      "ssim": [
+        0.9534573300381368,
+        0.034160530313853084
+      ],
+      "n_tiles": 46
+    },
+    {
+      "iso": 50,
+      "reference": "single frame",
+      "method": "bilinear",
+      "wb": "wb_after",
+      "psnr_db": [
+        40.6248723570096,
+        0.8695517201713667
+      ],
+      "ssim": [
+        0.9656085492278466,
+        0.025587138322534085
+      ],
+      "n_tiles": 46
+    },
+    {
+      "iso": 50,
+      "reference": "single frame",
+      "method": "mhc",
+      "wb": "wb_after",
+      "psnr_db": [
+        39.472178529890236,
+        0.8905696186102865
+      ],
+      "ssim": [
+        0.9473100196717616,
+        0.043419045873285315
+      ],
+      "n_tiles": 46
+    },
+    {
+      "iso": 50,
+      "reference": "single frame",
+      "method": "mhc_minus_bilinear",
+      "wb": "wb_before",
+      "psnr_db": [
+        -0.4951149085841635,
+        0.14352955172350268
+      ],
+      "frac_tiles_mhc_better": 0.1956521739130435
+    },
+    {
+      "iso": 50,
+      "reference": "single frame",
+      "method": "mhc_wb_before_minus_after",
+      "wb": "",
+      "psnr_db": [
+        0.6575789185352008,
+        0.1014876889770503
+      ]
+    },
+    {
+      "iso": 200,
+      "reference": "averaged burst",
+      "method": "bilinear",
+      "wb": "wb_before",
+      "psnr_db": [
+        41.59683408025779,
+        0.93969424324072
+      ],
+      "ssim": [
+        0.978334064191429,
+        0.022068693707918807
+      ],
+      "n_tiles": 48
+    },
+    {
+      "iso": 200,
+      "reference": "averaged burst",
+      "method": "mhc",
+      "wb": "wb_before",
+      "psnr_db": [
+        41.43969794530235,
+        0.9061010899815007
+      ],
+      "ssim": [
+        0.9715318077714047,
+        0.02921564481536147
+      ],
+      "n_tiles": 48
+    },
+    {
+      "iso": 200,
+      "reference": "averaged burst",
+      "method": "bilinear",
+      "wb": "wb_after",
+      "psnr_db": [
+        41.59683408025779,
+        0.93969424324072
+      ],
+      "ssim": [
+        0.9783340641914341,
+        0.022068693707919838
+      ],
+      "n_tiles": 48
+    },
+    {
+      "iso": 200,
+      "reference": "averaged burst",
+      "method": "mhc",
+      "wb": "wb_after",
+      "psnr_db": [
+        40.74012532297485,
+        0.9736079763674305
+      ],
+      "ssim": [
+        0.9666089498137019,
+        0.036624775696050875
+      ],
+      "n_tiles": 48
+    },
+    {
+      "iso": 200,
+      "reference": "averaged burst",
+      "method": "mhc_minus_bilinear",
+      "wb": "wb_before",
+      "psnr_db": [
+        -0.15713613495544365,
+        0.15136847599842776
+      ],
+      "frac_tiles_mhc_better": 0.3958333333333333
+    },
+    {
+      "iso": 200,
+      "reference": "averaged burst",
+      "method": "mhc_wb_before_minus_after",
+      "wb": "",
+      "psnr_db": [
+        0.6995726223275014,
+        0.1048761929419251
+      ]
+    },
+    {
+      "iso": 200,
+      "reference": "single frame",
+      "method": "bilinear",
+      "wb": "wb_before",
+      "psnr_db": [
+        39.506049809628664,
+        0.603109497147717
+      ],
+      "ssim": [
+        0.9448023840668044,
+        0.025403314395264623
+      ],
+      "n_tiles": 48
+    },
+    {
+      "iso": 200,
+      "reference": "single frame",
+      "method": "mhc",
+      "wb": "wb_before",
+      "psnr_db": [
+        38.699087154524065,
+        0.5193879703193098
+      ],
+      "ssim": [
+        0.923822988378222,
+        0.033892767616013175
+      ],
+      "n_tiles": 48
+    },
+    {
+      "iso": 200,
+      "reference": "single frame",
+      "method": "bilinear",
+      "wb": "wb_after",
+      "psnr_db": [
+        39.506049809628664,
+        0.603109497147717
+      ],
+      "ssim": [
+        0.9448023840667948,
+        0.02540331439526718
+      ],
+      "n_tiles": 48
+    },
+    {
+      "iso": 200,
+      "reference": "single frame",
+      "method": "mhc",
+      "wb": "wb_after",
+      "psnr_db": [
+        38.41241174506946,
+        0.6020796595816339
+      ],
+      "ssim": [
+        0.9209380254758202,
+        0.03909180005607751
+      ],
+      "n_tiles": 48
+    },
+    {
+      "iso": 200,
+      "reference": "single frame",
+      "method": "mhc_minus_bilinear",
+      "wb": "wb_before",
+      "psnr_db": [
+        -0.8069626551045985,
+        0.12564847392420544
+      ],
+      "frac_tiles_mhc_better": 0.10416666666666667
+    },
+    {
+      "iso": 200,
+      "reference": "single frame",
+      "method": "mhc_wb_before_minus_after",
+      "wb": "",
+      "psnr_db": [
+        0.28667540945460246,
+        0.09642488301907748
+      ]
+    },
+    {
+      "iso": 2500,
+      "reference": "averaged burst",
+      "method": "bilinear",
+      "wb": "wb_before",
+      "psnr_db": [
+        41.73032370668797,
+        0.908523118401208
+      ],
+      "ssim": [
+        0.9775857420830061,
+        0.01924696660684578
+      ],
+      "n_tiles": 47
+    },
+    {
+      "iso": 2500,
+      "reference": "averaged burst",
+      "method": "mhc",
+      "wb": "wb_before",
+      "psnr_db": [
+        41.434396476364626,
+        0.8402416276344233
+      ],
+      "ssim": [
+        0.9696650006413265,
+        0.025744574015731853
+      ],
+      "n_tiles": 47
+    },
+    {
+      "iso": 2500,
+      "reference": "averaged burst",
+      "method": "bilinear",
+      "wb": "wb_after",
+      "psnr_db": [
+        41.73032370668797,
+        0.9085231184012079
+      ],
+      "ssim": [
+        0.9775857420829982,
+        0.019246966606845224
+      ],
+      "n_tiles": 47
+    },
+    {
+      "iso": 2500,
+      "reference": "averaged burst",
+      "method": "mhc",
+      "wb": "wb_after",
+      "psnr_db": [
+        40.84604103917533,
+        0.9210213831439625
+      ],
+      "ssim": [
+        0.9656565182591212,
+        0.03211856098528822
+      ],
+      "n_tiles": 47
+    },
+    {
+      "iso": 2500,
+      "reference": "averaged burst",
+      "method": "mhc_minus_bilinear",
+      "wb": "wb_before",
+      "psnr_db": [
+        -0.29592723032334334,
+        0.16193139870690895
+      ],
+      "frac_tiles_mhc_better": 0.2553191489361702
+    },
+    {
+      "iso": 2500,
+      "reference": "averaged burst",
+      "method": "mhc_wb_before_minus_after",
+      "wb": "",
+      "psnr_db": [
+        0.5883554371892927,
+        0.11614527684654317
+      ]
+    },
+    {
+      "iso": 2500,
+      "reference": "single frame",
+      "method": "bilinear",
+      "wb": "wb_before",
+      "psnr_db": [
+        38.141951449629445,
+        0.428839522292034
+      ],
+      "ssim": [
+        0.9165142012836652,
+        0.032380838565811566
+      ],
+      "n_tiles": 47
+    },
+    {
+      "iso": 2500,
+      "reference": "single frame",
+      "method": "mhc",
+      "wb": "wb_before",
+      "psnr_db": [
+        37.04697129472781,
+        0.3560405461262956
+      ],
+      "ssim": [
+        0.8847323695642725,
+        0.04398782099221625
+      ],
+      "n_tiles": 47
+    },
+    {
+      "iso": 2500,
+      "reference": "single frame",
+      "method": "bilinear",
+      "wb": "wb_after",
+      "psnr_db": [
+        38.141951449629445,
+        0.4288395222920341
+      ],
+      "ssim": [
+        0.9165142012836753,
+        0.032380838565808694
+      ],
+      "n_tiles": 47
+    },
+    {
+      "iso": 2500,
+      "reference": "single frame",
+      "method": "mhc",
+      "wb": "wb_after",
+      "psnr_db": [
+        36.947247013475376,
+        0.41773985701302896
+      ],
+      "ssim": [
+        0.8839918236100346,
+        0.04488981996127059
+      ],
+      "n_tiles": 47
+    },
+    {
+      "iso": 2500,
+      "reference": "single frame",
+      "method": "mhc_minus_bilinear",
+      "wb": "wb_before",
+      "psnr_db": [
+        -1.0949801549016343,
+        0.11503842883566577
+      ],
+      "frac_tiles_mhc_better": 0.02127659574468085
+    },
+    {
+      "iso": 2500,
+      "reference": "single frame",
+      "method": "mhc_wb_before_minus_after",
+      "wb": "",
+      "psnr_db": [
+        0.09972428125243482,
+        0.0818569657560341
+      ]
+    }
+  ],
+  "demosaic_setup": {
+    "reference": "2x2 quarter resolution of the averaged burst (defects corrected, black level and shading applied), re-mosaicked RGGB",
+    "score_space": "linear camera RGB, 1 = saturation, WB applied before demosaicing and undone for scoring",
+    "tiles": "6 x 8 tiles of the quarter-resolution frame, 8 px border and pixels within 3 px of a reference value >= 0.95 excluded; PSNR pooled over tiles, \u00b1 is a 2000-resample bootstrap s.d. over tiles (paired for differences)"
+  },
+  "ablation_by_iso": {
+    "50": [
+      {
+        "change": "Full pipeline (MHC, correct order)",
+        "stages": {},
+        "psnr_db": [
+          33.58640888123305,
+          0.9114227716605008
+        ],
+        "delta_db": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "change": "Black level not subtracted",
+        "stages": {
+          "black_level": false
+        },
+        "psnr_db": [
+          15.167109451610294,
+          0.35815635720196004
+        ],
+        "delta_db": [
+          -18.419299429622754,
+          0.9379301344411021
+        ]
+      },
+      {
+        "change": "Lens shading not corrected",
+        "stages": {
+          "shading": false
+        },
+        "psnr_db": [
+          19.09410940212348,
+          0.5573359691219031
+        ],
+        "delta_db": [
+          -14.492299479109569,
+          1.2698527898094634
+        ]
+      },
+      {
+        "change": "White balance after demosaicing",
+        "stages": {
+          "wb": "after_demosaic"
+        },
+        "psnr_db": [
+          30.3828493905024,
+          0.9600743522235342
+        ],
+        "delta_db": [
+          -3.2035594907306475,
+          0.14821251215763023
+        ]
+      },
+      {
+        "change": "Bilinear instead of MHC",
+        "stages": {
+          "demosaic": "bilinear"
+        },
+        "psnr_db": [
+          34.321881872954464,
+          0.7685248977829104
+        ],
+        "delta_db": [
+          0.7354729917214158,
+          0.315880333948495
+        ]
+      },
+      {
+        "change": "No denoising",
+        "stages": {
+          "denoise": "none"
+        },
+        "psnr_db": [
+          32.797266262259136,
+          0.7772978258864184
+        ],
+        "delta_db": [
+          -0.7891426189739121,
+          0.1432994618834346
+        ]
+      },
+      {
+        "change": "Denoising after tone curve and encoding",
+        "stages": {
+          "denoise": "display"
+        },
+        "psnr_db": [
+          33.38819969835803,
+          0.9036085081379871
+        ],
+        "delta_db": [
+          -0.19820918287501854,
+          0.035562360210522115
+        ]
+      },
+      {
+        "change": "Color matrix after the tone curve",
+        "stages": {
+          "ccm": "after_tone"
+        },
+        "psnr_db": [
+          33.34584669121008,
+          0.9068455794377343
+        ],
+        "delta_db": [
+          -0.2405621900229704,
+          0.1146412786238861
+        ]
+      },
+      {
+        "change": "No color matrix",
+        "stages": {
+          "ccm": "none"
+        },
+        "psnr_db": [
+          28.930832334292,
+          0.6662825791943913
+        ],
+        "delta_db": [
+          -4.655576546941049,
+          0.48045013049074264
+        ]
+      },
+      {
+        "change": "No sharpening",
+        "stages": {
+          "sharpen": false
+        },
+        "psnr_db": [
+          34.733467060481374,
+          0.8849342164759716
+        ],
+        "delta_db": [
+          1.1470581792483259,
+          0.04254780118831272
+        ]
+      },
+      {
+        "change": "Defective pixels not corrected",
+        "stages": {
+          "defects": false
+        },
+        "psnr_db": [
+          33.58639896937795,
+          0.9114188440504072
+        ],
+        "delta_db": [
+          -9.91185509491288e-06,
+          9.335713491191026e-06
+        ]
+      }
+    ],
+    "200": [
+      {
+        "change": "Full pipeline (MHC, correct order)",
+        "stages": {},
+        "psnr_db": [
+          32.903661406431766,
+          0.764799770523502
+        ],
+        "delta_db": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "change": "Black level not subtracted",
+        "stages": {
+          "black_level": false
+        },
+        "psnr_db": [
+          14.913488966844566,
+          0.3323159151059939
+        ],
+        "delta_db": [
+          -17.990172439587198,
+          0.7969773576258743
+        ]
+      },
+      {
+        "change": "Lens shading not corrected",
+        "stages": {
+          "shading": false
+        },
+        "psnr_db": [
+          19.140738141969788,
+          0.5337594190309713
+        ],
+        "delta_db": [
+          -13.762923264461978,
+          1.1036456190526809
+        ]
+      },
+      {
+        "change": "White balance after demosaicing",
+        "stages": {
+          "wb": "after_demosaic"
+        },
+        "psnr_db": [
+          29.945382105846612,
+          0.812504187166644
+        ],
+        "delta_db": [
+          -2.958279300585154,
+          0.12228048484208869
+        ]
+      },
+      {
+        "change": "Bilinear instead of MHC",
+        "stages": {
+          "demosaic": "bilinear"
+        },
+        "psnr_db": [
+          32.906413845790894,
+          0.545551687191324
+        ],
+        "delta_db": [
+          0.002752439359127834,
+          0.3135898836387841
+        ]
+      },
+      {
+        "change": "No denoising",
+        "stages": {
+          "denoise": "none"
+        },
+        "psnr_db": [
+          31.47181632424616,
+          0.5890150835851549
+        ],
+        "delta_db": [
+          -1.4318450821856068,
+          0.19829471044707703
+        ]
+      },
+      {
+        "change": "Denoising after tone curve and encoding",
+        "stages": {
+          "denoise": "display"
+        },
+        "psnr_db": [
+          32.46158503811915,
+          0.7657083359583908
+        ],
+        "delta_db": [
+          -0.44207636831261254,
+          0.08501653003862955
+        ]
+      },
+      {
+        "change": "Color matrix after the tone curve",
+        "stages": {
+          "ccm": "after_tone"
+        },
+        "psnr_db": [
+          32.7235340948512,
+          0.7750353461491544
+        ],
+        "delta_db": [
+          -0.18012731158056283,
+          0.08922048883398882
+        ]
+      },
+      {
+        "change": "No color matrix",
+        "stages": {
+          "ccm": "none"
+        },
+        "psnr_db": [
+          28.657935186781195,
+          0.6423673545341352
+        ],
+        "delta_db": [
+          -4.245726219650571,
+          0.38625620553372353
+        ]
+      },
+      {
+        "change": "No sharpening",
+        "stages": {
+          "sharpen": false
+        },
+        "psnr_db": [
+          34.04451202636939,
+          0.7575300204419645
+        ],
+        "delta_db": [
+          1.1408506199376234,
+          0.03582729881597417
+        ]
+      },
+      {
+        "change": "Defective pixels not corrected",
+        "stages": {
+          "defects": false
+        },
+        "psnr_db": [
+          32.90346063365572,
+          0.7647721255459083
+        ],
+        "delta_db": [
+          -0.00020077277604713117,
+          7.607737057914564e-05
+        ]
+      }
+    ],
+    "2500": [
+      {
+        "change": "Full pipeline (MHC, correct order)",
+        "stages": {},
+        "psnr_db": [
+          32.12119959632345,
+          0.6114588507389231
+        ],
+        "delta_db": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "change": "Black level not subtracted",
+        "stages": {
+          "black_level": false
+        },
+        "psnr_db": [
+          14.880497719480797,
+          0.3435653455511327
+        ],
+        "delta_db": [
+          -17.240701876842653,
+          0.6478280765767299
+        ]
+      },
+      {
+        "change": "Lens shading not corrected",
+        "stages": {
+          "shading": false
+        },
+        "psnr_db": [
+          19.154260167022432,
+          0.5403734340628186
+        ],
+        "delta_db": [
+          -12.966939429301018,
+          0.9325545885702506
+        ]
+      },
+      {
+        "change": "White balance after demosaicing",
+        "stages": {
+          "wb": "after_demosaic"
+        },
+        "psnr_db": [
+          29.466756183425538,
+          0.6508664182378601
+        ],
+        "delta_db": [
+          -2.654443412897912,
+          0.09665109438191297
+        ]
+      },
+      {
+        "change": "Bilinear instead of MHC",
+        "stages": {
+          "demosaic": "bilinear"
+        },
+        "psnr_db": [
+          31.13817395030583,
+          0.41300411636595363
+        ],
+        "delta_db": [
+          -0.9830256460176194,
+          0.28931909864611594
+        ]
+      },
+      {
+        "change": "No denoising",
+        "stages": {
+          "denoise": "none"
+        },
+        "psnr_db": [
+          29.99646130816323,
+          0.44325892613639384
+        ],
+        "delta_db": [
+          -2.12473828816022,
+          0.222003333073831
+        ]
+      },
+      {
+        "change": "Denoising after tone curve and encoding",
+        "stages": {
+          "denoise": "display"
+        },
+        "psnr_db": [
+          31.288855935363515,
+          0.6388619802986097
+        ],
+        "delta_db": [
+          -0.8323436609599355,
+          0.16934704307926937
+        ]
+      },
+      {
+        "change": "Color matrix after the tone curve",
+        "stages": {
+          "ccm": "after_tone"
+        },
+        "psnr_db": [
+          32.065741831611504,
+          0.639989903081012
+        ],
+        "delta_db": [
+          -0.055457764711945856,
+          0.08101021796367265
+        ]
+      },
+      {
+        "change": "No color matrix",
+        "stages": {
+          "ccm": "none"
+        },
+        "psnr_db": [
+          28.039580788904352,
+          0.5744628526251518
+        ],
+        "delta_db": [
+          -4.0816188074190975,
+          0.3104914503047704
+        ]
+      },
+      {
+        "change": "No sharpening",
+        "stages": {
+          "sharpen": false
+        },
+        "psnr_db": [
+          33.32954019589732,
+          0.6247781187840654
+        ],
+        "delta_db": [
+          1.208340599573873,
+          0.043628197455596096
+        ]
+      },
+      {
+        "change": "Defective pixels not corrected",
+        "stages": {
+          "defects": false
+        },
+        "psnr_db": [
+          32.120808769264016,
+          0.611442926855738
+        ],
+        "delta_db": [
+          -0.0003908270594337182,
+          0.00013816499248944515
+        ]
+      }
+    ]
+  },
+  "ablation_setup": {
+    "reference": "averaged burst, 2x2 quarter resolution, through WB, matrix, fixed exposure, tone curve and sRGB (no demosaic, denoise or sharpening)",
+    "input": "frame 1 of the same burst, defects corrected (unless ablated), 2x2 quarter resolution in DN, re-mosaicked RGGB",
+    "score_space": "display sRGB, peak 1; exposure gain fixed from the reference so no variant can re-expose itself",
+    "tiles": "same tiles and mask as demosaicing; delta = variant \u2212 full, paired bootstrap s.d."
+  },
+  "stage_times_container": {
+    "hardware": "AMD64 Family 25 Model 33 Stepping 0, AuthenticAMD, 16 threads (cloud container, not Jon's PC)",
+    "size": "4030 x 3022",
+    "ms": {
+      "defects": 88.47840002272278,
+      "black_level": 82.64080004300922,
+      "shading": 24.051799904555082,
+      "white_balance": 36.26409999560565,
+      "demosaic": 1342.3488000407815,
+      "denoise": 10683.19660006091,
+      "color_matrix": 87.02489989809692,
+      "tone_and_encode": 1230.9086000313982,
+      "sharpen": 500.18119998276234
+    },
+    "total_ms": 14076.192300068215
+  },
+  "demosaic_noise_fit": {
+    "model": "MSE_mhc - MSE_bil = D + c * sigma_ref^2 (sigma as a fraction of full scale)",
+    "D_mse": [
+      2.082923450126378e-06,
+      1.027846131480462e-06
+    ],
+    "c": [
+      0.27159723051746293,
+      0.01441294096469901
+    ],
+    "D_in_db_at_iso50_bilinear_level": 0.13596429623390918,
+    "D_in_db_se": 0.06555672309972324,
+    "points": [
+      {
+        "iso": 50,
+        "reference": "averaged burst",
+        "sigma_dn": 3.5211749999999995,
+        "mse_diff": 1.6216651628734745e-06
+      },
+      {
+        "iso": 50,
+        "reference": "single frame",
+        "sigma_dn": 19.91877376195633,
+        "mse_diff": 1.0457439612596283e-05
+      },
+      {
+        "iso": 200,
+        "reference": "averaged burst",
+        "sigma_dn": 6.814317339616639,
+        "mse_diff": 2.550873037639748e-06
+      },
+      {
+        "iso": 200,
+        "reference": "single frame",
+        "sigma_dn": 27.257269358466555,
+        "mse_diff": 2.2878990336599423e-05
+      },
+      {
+        "iso": 2500,
+        "reference": "averaged burst",
+        "sigma_dn": 10.745654266318546,
+        "mse_diff": 4.7342220530108655e-06
+      },
+      {
+        "iso": 2500,
+        "reference": "single frame",
+        "sigma_dn": 42.982617065274184,
+        "mse_diff": 4.398711780605056e-05
+      }
+    ]
+  },
+  "noise_model": {
+    "50": {
+      "baseline_exposure_ev": 0.0,
+      "sensor_iso": 50.0,
+      "K_carried_dn_per_e": [
+        0.24600000000000002,
+        0.021
+      ],
+      "read_noise_dark_dn": 1.7542954684263323,
+      "read_noise_dark_e": 7.13128239197696,
+      "K_burst_ptc_dn_per_e": 0.24408687950368255,
+      "offset_burst_ptc_dn2": 4.160324645030648,
+      "ptc_points": {
+        "mean_dn": [
+          75.91625015492652,
+          114.71332204854471,
+          156.84828974954186,
+          214.98156304676652,
+          257.62874709515546,
+          282.60550008994784,
+          319.3357450754648,
+          465.55221666961125,
+          532.1860013318545,
+          576.2922311119476,
+          619.9894648909252,
+          672.4156328449202,
+          744.6495145980448,
+          886.938295812439,
+          1438.5651879075372,
+          1575.3372363761323,
+          1635.1104711487058,
+          1741.279187826994,
+          1876.0950907149556,
+          2001.9668525281209,
+          2135.9015705388665,
+          2282.2078744986125,
+          2434.649240944789,
+          2671.8930177444536
+        ],
+        "var_dn2": [
+          17.58482208,
+          27.476284499999995,
+          53.85351762,
+          70.33928832,
+          109.90513799999998,
+          158.26339872,
+          247.28656049999995,
+          215.41407048,
+          185.73968321999996,
+          215.41407048,
+          247.28656049999995,
+          281.35715328,
+          356.0926471199999,
+          742.9587328799998,
+          531.9408679199998,
+          439.6205519999999,
+          439.6205519999999,
+          317.62584882,
+          317.62584882,
+          356.0926471199999,
+          396.75754818,
+          484.68165858,
+          531.9408679199998,
+          633.05359488
+        ]
+      },
+      "model_over_measured_var_median": 0.7846183552248243
+    },
+    "200": {
+      "baseline_exposure_ev": 0.016551239414406692,
+      "sensor_iso": 197.71862252404256,
+      "K_carried_dn_per_e": [
+        0.9727756228182893,
+        0.08304182146009788
+      ],
+      "read_noise_dark_dn": 2.465108161150379,
+      "read_noise_dark_e": 2.534097384151712,
+      "K_burst_ptc_dn_per_e": 0.948328280470392,
+      "offset_burst_ptc_dn2": -1.6494904460629294,
+      "ptc_points": {
+        "mean_dn": [
+          69.42894714879931,
+          109.70671696727119,
+          148.08246747888003,
+          205.02437633201194,
+          239.32634860324856,
+          260.21342773523935,
+          287.03515721804325,
+          382.76411684034167,
+          473.6836430147488,
+          513.2199256796125,
+          550.4240135762235,
+          589.7487661705482,
+          637.8644048586276,
+          705.9388848668069,
+          831.6342742860943,
+          1318.9216138499796,
+          1452.9241402346956,
+          1522.905668829236,
+          1652.648628141026,
+          1791.8396628923663,
+          1928.1604057964169,
+          2080.7345349926286,
+          2241.095245514672,
+          2554.7170845444753
+        ],
+        "var_dn2": [
+          70.33928832,
+          109.90513799999998,
+          132.98521697999996,
+          185.73968321999996,
+          215.41407048,
+          247.28656049999995,
+          247.28656049999995,
+          356.0926471199999,
+          396.75754818,
+          439.6205519999999,
+          484.68165858,
+          531.9408679199998,
+          581.3981800199998,
+          633.05359488,
+          801.20845602,
+          1125.42861312,
+          1196.8669528199998,
+          1270.50339528,
+          1671.6571489799999,
+          2325.5927200799993,
+          2638.8223633799994,
+          2747.6284499999997,
+          2858.63263938,
+          2971.8349315199994
+        ]
+      },
+      "model_over_measured_var_median": 1.0838096511584654
+    },
+    "2500": {
+      "baseline_exposure_ev": 2.5331799982962773,
+      "sensor_iso": 431.89367582950103,
+      "K_carried_dn_per_e": [
+        2.124916885081145,
+        0.18139534384839046
+      ],
+      "read_noise_dark_dn": 3.625882910623613,
+      "read_noise_dark_e": 1.7063645811657946,
+      "K_burst_ptc_dn_per_e": 1.9333920628979153,
+      "offset_burst_ptc_dn2": 17.240585392415316,
+      "ptc_points": {
+        "mean_dn": [
+          66.14367290128774,
+          101.31328627632217,
+          149.64734904498496,
+          204.88043671671898,
+          240.07948396710844,
+          261.8004392713901,
+          287.3726332028784,
+          358.2547142446632,
+          460.2364787622149,
+          500.94501096100174,
+          537.3558777010908,
+          573.8496982374502,
+          613.9434412576762,
+          666.157234919069,
+          759.0718545660004,
+          1007.5464032923185,
+          1393.51484465595,
+          1451.8081277131341,
+          1563.575508425629,
+          1714.2808431442247,
+          1854.3496330869768,
+          2023.20585881639,
+          2204.3984424338723,
+          2491.4453259059956
+        ],
+        "var_dn2": [
+          132.98521697999996,
+          215.41407048,
+          317.62584882,
+          439.6205519999999,
+          531.9408679199998,
+          581.3981800199998,
+          633.05359488,
+          742.9587328799998,
+          861.65628192,
+          924.3022105799998,
+          989.1462419999998,
+          1056.18837618,
+          1196.8669528199998,
+          1346.3379404999998,
+          1671.6571489799999,
+          2532.21437952,
+          2747.6284499999997,
+          2747.6284499999997,
+          3087.2353264199996,
+          3204.83382408,
+          3570.81793362,
+          3825.79785378,
+          3956.584967999999,
+          4224.75350472
+        ]
+      },
+      "model_over_measured_var_median": 1.0917292078266774
+    }
+  },
+  "denoise_setup": {
+    "domain": "packed raw (R, Gr, Gb, B planes), black-subtracted, / span to saturation, before shading and WB",
+    "reference": "aligned average of frames 2..N (test frame excluded)",
+    "test": "frame 1 (alignment reference, not resampled)",
+    "train_region": "left 70% of each averaged burst (all N frames)",
+    "test_region": "right 30%",
+    "tiles": "8 x 2 tiles of the held-out strip; PSNR pooled, bootstrap s.d.; SSIM mean \u00b1 s.d. over tiles",
+    "reference_residual": {
+      "50": {
+        "reference_frames": 31,
+        "residual_sigma_dn": 3.5775173775191664
+      },
+      "200": {
+        "reference_frames": 15,
+        "residual_sigma_dn": 7.037796685895379
+      },
+      "2500": {
+        "reference_frames": 15,
+        "residual_sigma_dn": 11.098064004681175
+      }
+    },
+    "params": 49732,
+    "train": {
+      "513": {
+        "steps": 3000,
+        "seconds": 476.26691028799996,
+        "final_loss": 0.0031279439362697304,
+        "loss_curve": [
+          0.005738060800358653,
+          0.004891171343624592,
+          0.004896594057790935,
+          0.004876474179327488,
+          0.00484050081577152,
+          0.004916557110846043,
+          0.004758839211426676,
+          0.004578550648875535,
+          0.00468821978662163,
+          0.004413645598106086,
+          0.00433296671602875,
+          0.004384201052598655,
+          0.004339136229828,
+          0.004004082311876118,
+          0.003919982016086578,
+          0.00390422607306391,
+          0.0038036341639235615,
+          0.0037846314487978818,
+          0.003802016666159034,
+          0.0036266387440264227,
+          0.0035571745270863175,
+          0.0035169386956840753,
+          0.0035099042393267155,
+          0.003435507700778544,
+          0.0034628255665302278,
+          0.0035140671068802478,
+          0.0033956549922004343,
+          0.003480908516794443,
+          0.0034057830274105074,
+          0.0034310168121010065,
+          0.0032851631846278905,
+          0.0033510398538783193,
+          0.0033335734624415636,
+          0.0033508402621373534,
+          0.00334140979219228,
+          0.0033435598108917473,
+          0.003341338122263551,
+          0.003299686424434185,
+          0.0032230647467076778,
+          0.003245330937206745,
+          0.0031897772336378694,
+          0.003308531860820949,
+          0.003290099073201418,
+          0.003150086444802582,
+          0.0032066233828663827,
+          0.003230597940273583,
+          0.0032418288942426443,
+          0.0031144994543865325,
+          0.003058130363933742,
+          0.0031766000855714084,
+          0.003124203821644187,
+          0.0031221682485193013,
+          0.0031521793873980643,
+          0.003217752636410296,
+          0.0031407237239181995,
+          0.0031059522833675147,
+          0.0031813252344727516,
+          0.003114547966979444,
+          0.0031625749077647926,
+          0.003093312964774668
+        ]
+      },
+      "2026": {
+        "steps": 3000,
+        "seconds": 485.9605027089999,
+        "final_loss": 0.002987858424894512,
+        "loss_curve": [
+          0.008651312300935387,
+          0.005550335207954049,
+          0.005239911605603993,
+          0.0049965993547812105,
+          0.004907938363030553,
+          0.005044169439934194,
+          0.005036275805905461,
+          0.004686059821397066,
+          0.004775061225518584,
+          0.004791229385882616,
+          0.004735223320312798,
+          0.004765032501891256,
+          0.004625408761203289,
+          0.004547128933481872,
+          0.004515114296227693,
+          0.004346030936576426,
+          0.0042440178897231815,
+          0.0042846199125051495,
+          0.00408592056017369,
+          0.004253006563521922,
+          0.004058857574127614,
+          0.0037816980713978408,
+          0.0037503334181383254,
+          0.0037732594599947334,
+          0.003746569771319628,
+          0.003689028937369585,
+          0.00360747376922518,
+          0.0036962489085271954,
+          0.003535008658654988,
+          0.003488226034678519,
+          0.003337081652134657,
+          0.003245207201689482,
+          0.003365194546058774,
+          0.0032226355886086824,
+          0.0033115220116451383,
+          0.0032535668509081008,
+          0.003243843289092183,
+          0.003135286713950336,
+          0.003165501574985683,
+          0.003173357001505792,
+          0.003148500984534621,
+          0.0030879743909463285,
+          0.00306042293086648,
+          0.0031686455430462957,
+          0.003020465564914048,
+          0.003100911392830312,
+          0.002987861237488687,
+          0.003079963200725615,
+          0.0030020046513527633,
+          0.0030111367860808968,
+          0.003075842629186809,
+          0.003064532442949712,
+          0.00296863014344126,
+          0.00309176426846534,
+          0.0031595520302653314,
+          0.0029384424816817044,
+          0.0030657058395445348,
+          0.002931986660696566,
+          0.0029734954237937926,
+          0.0030022214259952306
+        ]
+      }
+    },
+    "architecture": "DnCNN-style, 7 conv 3x3 layers, 32 channels, ReLU, residual; input 4 noisy planes + 4 noise-s.d. planes",
+    "training": "3000 steps x 16 patches of 64 x 64 packed px, Adam lr 1e-3 cosine, L1; Poisson-Gaussian noise, K log-uniform between the ISO 50 and ISO 2500 values, brightness x U(0.25, 1.2), flips/rotations",
+    "n_training_pairs": 48000
+  },
+  "denoise_eval": [
+    {
+      "iso": 50,
+      "method": "noisy",
+      "psnr_db": [
+        46.34950200187496,
+        0.4425133094030419
+      ],
+      "minus_nlm_vst_db": [
+        -3.2452964771558612,
+        0.44236611321864217
+      ],
+      "ssim": [
+        0.9789456333085638,
+        0.008429211524160457
+      ],
+      "lpips": [
+        0.03046616504434496,
+        0.009091541129638496
+      ]
+    },
+    {
+      "iso": 50,
+      "method": "NLM (plain, Part A setting)",
+      "psnr_db": [
+        48.98151521720117,
+        0.5100827932965637
+      ],
+      "minus_nlm_vst_db": [
+        -0.6132832618296504,
+        0.10740654728536352
+      ],
+      "ssim": [
+        0.9891709352438132,
+        0.004130072572929482
+      ],
+      "lpips": [
+        0.04391746746841818,
+        0.03619520063010984
+      ]
+    },
+    {
+      "iso": 50,
+      "method": "NLM (VST, tuned)",
+      "psnr_db": [
+        49.59479847903082,
+        0.517507433781324
+      ],
+      "minus_nlm_vst_db": [
+        0.0,
+        0.0
+      ],
+      "ssim": [
+        0.9908716389867085,
+        0.003191553453335747
+      ],
+      "lpips": [
+        0.03662581340176985,
+        0.02799073282145106
+      ]
+    },
+    {
+      "iso": 50,
+      "method": "learned seed 513",
+      "psnr_db": [
+        49.388441953286524,
+        0.5140875650747592
+      ],
+      "minus_nlm_vst_db": [
+        -0.20635652574429741,
+        0.07250929335952026
+      ],
+      "ssim": [
+        0.9905352647045377,
+        0.0034527035574642047
+      ],
+      "lpips": null
+    },
+    {
+      "iso": 50,
+      "method": "learned seed 2026",
+      "psnr_db": [
+        49.57006972806606,
+        0.5392724145366941
+      ],
+      "minus_nlm_vst_db": [
+        -0.024728750964762014,
+        0.07386204033982237
+      ],
+      "ssim": [
+        0.9910569011851266,
+        0.0034387715231487064
+      ],
+      "lpips": null
+    },
+    {
+      "iso": 50,
+      "method": "learned",
+      "psnr_db": [
+        49.388441953286524,
+        0.5140875650747592
+      ],
+      "minus_nlm_vst_db": [
+        -0.20635652574429741,
+        0.07250929335952026
+      ],
+      "ssim": [
+        0.9905352647045377,
+        0.0034527035574642047
+      ],
+      "lpips": [
+        0.014842832810245454,
+        0.004834006791522307
+      ]
+    },
+    {
+      "iso": 50,
+      "method": "learned, noise map x0.5",
+      "psnr_db": [
+        47.80998504426492,
+        0.44261957806214663
+      ],
+      "minus_nlm_vst_db": [
+        -1.7848134347659013,
+        0.2227995265491942
+      ],
+      "ssim": [
+        0.9854519651434253,
+        0.005161215030763482
+      ],
+      "lpips": null
+    },
+    {
+      "iso": 50,
+      "method": "learned, noise map x2.0",
+      "psnr_db": [
+        49.65933490069066,
+        0.5075240565804213
+      ],
+      "minus_nlm_vst_db": [
+        0.06453642165983808,
+        0.1026355871134697
+      ],
+      "ssim": [
+        0.9911784651197992,
+        0.003150414844975402
+      ],
+      "lpips": null
+    },
+    {
+      "iso": 50,
+      "method": "_nlm_h_factor",
+      "value": 0.9
+    },
+    {
+      "iso": 200,
+      "method": "noisy",
+      "psnr_db": [
+        42.11677981341541,
+        0.5236270246067227
+      ],
+      "minus_nlm_vst_db": [
+        -5.671879244904467,
+        0.47264906249004063
+      ],
+      "ssim": [
+        0.9457766766319554,
+        0.025502412283713975
+      ],
+      "lpips": [
+        0.09145367215387523,
+        0.017446165500763628
+      ]
+    },
+    {
+      "iso": 200,
+      "method": "NLM (plain, Part A setting)",
+      "psnr_db": [
+        47.14821919434003,
+        0.5150655484717578
+      ],
+      "minus_nlm_vst_db": [
+        -0.6404398639798501,
+        0.1815583555687132
+      ],
+      "ssim": [
+        0.9839939448606837,
+        0.0075697664154458595
+      ],
+      "lpips": [
+        0.0558888828381896,
+        0.039124199331948585
+      ]
+    },
+    {
+      "iso": 200,
+      "method": "NLM (VST, tuned)",
+      "psnr_db": [
+        47.78865905831988,
+        0.3802055156974813
+      ],
+      "minus_nlm_vst_db": [
+        0.0,
+        0.0
+      ],
+      "ssim": [
+        0.9861911992611747,
+        0.004527636094820902
+      ],
+      "lpips": [
+        0.055373852024786174,
+        0.03479071118782087
+      ]
+    },
+    {
+      "iso": 200,
+      "method": "learned seed 513",
+      "psnr_db": [
+        47.22309228666069,
+        0.35670438166699864
+      ],
+      "minus_nlm_vst_db": [
+        -0.5655667716591921,
+        0.14460171008201642
+      ],
+      "ssim": [
+        0.9843165920876955,
+        0.005390629357128247
+      ],
+      "lpips": null
+    },
+    {
+      "iso": 200,
+      "method": "learned seed 2026",
+      "psnr_db": [
+        47.52976442572631,
+        0.35795178125733085
+      ],
+      "minus_nlm_vst_db": [
+        -0.2588946325935666,
+        0.12185437841051572
+      ],
+      "ssim": [
+        0.9859620733766141,
+        0.004694130816469696
+      ],
+      "lpips": null
+    },
+    {
+      "iso": 200,
+      "method": "learned",
+      "psnr_db": [
+        47.22309228666069,
+        0.35670438166699864
+      ],
+      "minus_nlm_vst_db": [
+        -0.5655667716591921,
+        0.14460171008201642
+      ],
+      "ssim": [
+        0.9843165920876955,
+        0.005390629357128247
+      ],
+      "lpips": [
+        0.040537391090765595,
+        0.006694780624700076
+      ]
+    },
+    {
+      "iso": 200,
+      "method": "learned, noise map x0.5",
+      "psnr_db": [
+        45.20307050779969,
+        0.38963452415886113
+      ],
+      "minus_nlm_vst_db": [
+        -2.5855885505201925,
+        0.2639877523512632
+      ],
+      "ssim": [
+        0.9736835471317538,
+        0.010047157601150316
+      ],
+      "lpips": null
+    },
+    {
+      "iso": 200,
+      "method": "learned, noise map x2.0",
+      "psnr_db": [
+        46.9942288109791,
+        0.3780075886887754
+      ],
+      "minus_nlm_vst_db": [
+        -0.7944302473407774,
+        0.11250617500936054
+      ],
+      "ssim": [
+        0.9842261674000357,
+        0.005469739532895339
+      ],
+      "lpips": null
+    },
+    {
+      "iso": 200,
+      "method": "_nlm_h_factor",
+      "value": 0.7
+    },
+    {
+      "iso": 2500,
+      "method": "noisy",
+      "psnr_db": [
+        38.910001135415406,
+        0.47978774408061564
+      ],
+      "minus_nlm_vst_db": [
+        -6.9346735006190485,
+        0.405398680922581
+      ],
+      "ssim": [
+        0.8954898103783567,
+        0.04071557472331481
+      ],
+      "lpips": [
+        0.16407767729833722,
+        0.02894298325521724
+      ]
+    },
+    {
+      "iso": 2500,
+      "method": "NLM (plain, Part A setting)",
+      "psnr_db": [
+        45.33386364275486,
+        0.5979506718841942
+      ],
+      "minus_nlm_vst_db": [
+        -0.5108109932795983,
+        0.22629333604646795
+      ],
+      "ssim": [
+        0.9780007197417696,
+        0.01247980427335341
+      ],
+      "lpips": [
+        0.06842656445223838,
+        0.04005400363981779
+      ]
+    },
+    {
+      "iso": 2500,
+      "method": "NLM (VST, tuned)",
+      "psnr_db": [
+        45.844674636034455,
+        0.4202667954575048
+      ],
+      "minus_nlm_vst_db": [
+        0.0,
+        0.0
+      ],
+      "ssim": [
+        0.9801674129718998,
+        0.007065754926286061
+      ],
+      "lpips": [
+        0.07444063713774085,
+        0.03514784994242591
+      ]
+    },
+    {
+      "iso": 2500,
+      "method": "learned seed 513",
+      "psnr_db": [
+        44.795126226135906,
+        0.3661796555957996
+      ],
+      "minus_nlm_vst_db": [
+        -1.0495484098985486,
+        0.09290723612027128
+      ],
+      "ssim": [
+        0.9734968601402749,
+        0.008177465311959188
+      ],
+      "lpips": null
+    },
+    {
+      "iso": 2500,
+      "method": "learned seed 2026",
+      "psnr_db": [
+        45.225456060444415,
+        0.39074224624671394
+      ],
+      "minus_nlm_vst_db": [
+        -0.6192185755900397,
+        0.06793323411377063
+      ],
+      "ssim": [
+        0.9770916530312095,
+        0.007214594847320826
+      ],
+      "lpips": null
+    },
+    {
+      "iso": 2500,
+      "method": "learned",
+      "psnr_db": [
+        44.795126226135906,
+        0.3661796555957996
+      ],
+      "minus_nlm_vst_db": [
+        -1.0495484098985486,
+        0.09290723612027128
+      ],
+      "ssim": [
+        0.9734968601402749,
+        0.008177465311959188
+      ],
+      "lpips": [
+        0.08024858636781573,
+        0.01619188194582411
+      ]
+    },
+    {
+      "iso": 2500,
+      "method": "learned, noise map x0.5",
+      "psnr_db": [
+        42.87955008083448,
+        0.32717565316198205
+      ],
+      "minus_nlm_vst_db": [
+        -2.965124555199978,
+        0.15758470239156228
+      ],
+      "ssim": [
+        0.9567849942113308,
+        0.012235096566641445
+      ],
+      "lpips": null
+    },
+    {
+      "iso": 2500,
+      "method": "learned, noise map x2.0",
+      "psnr_db": [
+        44.30908977930753,
+        0.4074760329180031
+      ],
+      "minus_nlm_vst_db": [
+        -1.5355848567269277,
+        0.11901021770012978
+      ],
+      "ssim": [
+        0.9710911583801872,
+        0.01019234989431425
+      ],
+      "lpips": null
+    },
+    {
+      "iso": 2500,
+      "method": "_nlm_h_factor",
+      "value": 1.4
+    }
+  ],
+  "learned_failure": {
+    "most detail": {
+      "rows": [
+        800,
+        880
+      ],
+      "cols_in_strip": [
+        0,
+        80
+      ],
+      "stats": {
+        "noisy frame": {
+          "kept": 0.9611625972865095,
+          "invented": 0.6463518827519766,
+          "mottle": 4.444312149755243e-06
+        },
+        "NLM (VST, tuned)": {
+          "kept": 0.824307334980985,
+          "invented": 0.24266947803072333,
+          "mottle": 5.4966964560467445e-06
+        },
+        "learned": {
+          "kept": 0.8586881615232977,
+          "invented": 0.2900217607482081,
+          "mottle": 4.2327893013251366e-06
+        }
+      }
+    },
+    "flattest": {
+      "rows": [
+        880,
+        960
+      ],
+      "cols_in_strip": [
+        320,
+        400
+      ],
+      "stats": {
+        "noisy frame": {
+          "kept": 0.5442890455402969,
+          "invented": 7.404428850260763,
+          "mottle": 1.124025054467189e-06
+        },
+        "NLM (VST, tuned)": {
+          "kept": 0.0032747673478328754,
+          "invented": 0.001983864860896051,
+          "mottle": 4.937265759219834e-07
+        },
+        "learned": {
+          "kept": 0.16981203954884322,
+          "invented": 0.8969473557391003,
+          "mottle": 6.614955737337553e-07
+        }
+      }
+    }
+  },
+  "onnx": {
+    "file": "denoiser.onnx",
+    "max_abs_diff": 1.7881393432617188e-07,
+    "eps_units": 1.7405312219221876,
+    "test_shape": [
+      1,
+      8,
+      1511,
+      605
+    ]
+  },
+  "denoise_synthetic_check": [
+    {
+      "iso": 50,
+      "method": "noisy",
+      "psnr_db": [
+        48.0378198174899,
+        0.5043138554761691
+      ],
+      "minus_nlm_vst_db": [
+        -2.606147547181827,
+        0.4741449847008336
+      ]
+    },
+    {
+      "iso": 50,
+      "method": "NLM (VST, tuned)",
+      "psnr_db": [
+        50.643967364671724,
+        0.34424870797620805
+      ],
+      "minus_nlm_vst_db": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "iso": 50,
+      "method": "learned seed 513",
+      "psnr_db": [
+        51.747304266363976,
+        0.36693884555312783
+      ],
+      "minus_nlm_vst_db": [
+        1.103336901692252,
+        0.19929912349155665
+      ]
+    },
+    {
+      "iso": 50,
+      "method": "learned seed 2026",
+      "psnr_db": [
+        51.94038175377429,
+        0.36640467671746846
+      ],
+      "minus_nlm_vst_db": [
+        1.2964143891025657,
+        0.17038615316971992
+      ]
+    },
+    {
+      "iso": 200,
+      "method": "noisy",
+      "psnr_db": [
+        42.46320441234974,
+        0.5081777309846209
+      ],
+      "minus_nlm_vst_db": [
+        -5.90233865563939,
+        0.4718451197384465
+      ]
+    },
+    {
+      "iso": 200,
+      "method": "NLM (VST, tuned)",
+      "psnr_db": [
+        48.36554306798913,
+        0.4026620153995225
+      ],
+      "minus_nlm_vst_db": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "iso": 200,
+      "method": "learned seed 513",
+      "psnr_db": [
+        48.12121975276277,
+        0.3697941127381646
+      ],
+      "minus_nlm_vst_db": [
+        -0.2443233152263602,
+        0.15634418938643288
+      ]
+    },
+    {
+      "iso": 200,
+      "method": "learned seed 2026",
+      "psnr_db": [
+        48.435128443831374,
+        0.37553528777634343
+      ],
+      "minus_nlm_vst_db": [
+        0.06958537584224445,
+        0.12666074021108775
+      ]
+    },
+    {
+      "iso": 2500,
+      "method": "noisy",
+      "psnr_db": [
+        39.118110810367384,
+        0.497625489496168
+      ],
+      "minus_nlm_vst_db": [
+        -7.412503133178625,
+        0.41498102026052386
+      ]
+    },
+    {
+      "iso": 2500,
+      "method": "NLM (VST, tuned)",
+      "psnr_db": [
+        46.53061394354601,
+        0.4395486854083112
+      ],
+      "minus_nlm_vst_db": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "iso": 2500,
+      "method": "learned seed 513",
+      "psnr_db": [
+        45.83298576550413,
+        0.3659924906935962
+      ],
+      "minus_nlm_vst_db": [
+        -0.6976281780418816,
+        0.13013509068358275
+      ]
+    },
+    {
+      "iso": 2500,
+      "method": "learned seed 2026",
+      "psnr_db": [
+        46.24557853769896,
+        0.37686702069607964
+      ],
+      "minus_nlm_vst_db": [
+        -0.28503540584704723,
+        0.11235240103971576
+      ]
+    }
+  ],
+  "latency": [
+    {
+      "what": "learned denoiser (ONNX Runtime)",
+      "size": "512 \u00d7 512 packed (4 planes)",
+      "hardware": "AMD Ryzen 7 5800X 8-Core Processor, 16 logical cores, Windows",
+      "runtime": "onnxruntime 1.24.4",
+      "ms": [
+        52.18064001528546,
+        5.202005934523536
+      ],
+      "runs": [
+        47.5832000374794,
+        56.067600031383336,
+        55.014500045217574,
+        62.06500006373972,
+        47.357299947179854,
+        57.488700025714934,
+        46.573700034059584,
+        50.91849993914366,
+        50.171900074929,
+        48.565999954007566
+      ]
+    },
+    {
+      "what": "learned denoiser (ONNX Runtime)",
+      "size": "2015 \u00d7 1511 packed (4 planes) = one 12 MP frame",
+      "hardware": "AMD Ryzen 7 5800X 8-Core Processor, 16 logical cores, Windows",
+      "runtime": "onnxruntime 1.24.4",
+      "ms": [
+        716.8465799884871,
+        8.684383758867
+      ],
+      "runs": [
+        718.797400011681,
+        729.4284999370575,
+        704.6002000570297,
+        715.919699985534,
+        703.9357998874038,
+        727.4543000385165,
+        723.3609999530017,
+        718.1083000032231,
+        710.3287000209093,
+        716.5318999905139
+      ]
+    },
+    {
+      "what": "learned denoiser (ONNX Runtime)",
+      "size": "2015 \u00d7 1511 packed (4 planes) = one 12 MP frame",
+      "hardware": "DmlExecutionProvider on AMD Radeon RX 7900 XT",
+      "runtime": "onnxruntime 1.24.4",
+      "ms": [
+        34.547730011399835,
+        0.27392974602997994
+      ],
+      "runs": [
+        34.14989996235818,
+        34.246499999426305,
+        34.938399912789464,
+        34.40850006882101,
+        34.838000079616904,
+        34.51870009303093,
+        34.60269991774112,
+        34.89230002742261,
+        34.55240000039339,
+        34.32990005239844
+      ],
+      "max_abs_diff_vs_cpu": 8.568167686462402e-07
+    }
+  ],
+  "end_to_end": {
+    "learned": {
+      "total_ms": [
+        4353.532133313517,
+        9.457539587145458
+      ],
+      "stages_ms": {
+        "defects": [
+          104.61220001646628,
+          0.4883838736380541
+        ],
+        "black_level": [
+          83.05553335230798,
+          2.4211052295855935
+        ],
+        "denoise_raw": [
+          973.4005333157256,
+          2.342761195335891
+        ],
+        "shading": [
+          28.063099986563127,
+          0.2534117744402225
+        ],
+        "white_balance": [
+          35.057933341401316,
+          0.3732529592778456
+        ],
+        "demosaic": [
+          1311.4153333396341,
+          10.623194065324915
+        ],
+        "denoise": [
+          0.02109996664027373,
+          0.0074101445673280175
+        ],
+        "color_matrix": [
+          84.2200667054082,
+          0.3559893897307521
+        ],
+        "tone_and_encode": [
+          1239.5098333169396,
+          4.202444333787296
+        ],
+        "sharpen": [
+          484.4452999920274,
+          5.793281772591033
+        ]
+      },
+      "slowest": "demosaic",
+      "slowest_fraction": 0.3012301949730879,
+      "size": "4030 \u00d7 3022",
+      "runs_kept": 3
+    },
+    "nlm": {
+      "total_ms": [
+        13226.249600062147,
+        79.54767442478366
+      ],
+      "stages_ms": {
+        "defects": [
+          113.84429997997358,
+          0.11568264476833989
+        ],
+        "black_level": [
+          82.2663499857299,
+          0.0647002692299687
+        ],
+        "shading": [
+          23.6418999847956,
+          0.4593365229972801
+        ],
+        "white_balance": [
+          35.82485002698377,
+          0.355038384092628
+        ],
+        "demosaic": [
+          1302.7735499781556,
+          0.8074452901865964
+        ],
+        "denoise": [
+          9867.180150002241,
+          85.24278313488641
+        ],
+        "color_matrix": [
+          86.81579999392852,
+          4.633105015988955
+        ],
+        "tone_and_encode": [
+          1223.239150014706,
+          0.21672831466612888
+        ],
+        "sharpen": [
+          480.95694999210536,
+          0.716935509235896
+        ]
+      },
+      "slowest": "denoise",
+      "slowest_fraction": 0.7460300877699962,
+      "size": "4030 \u00d7 3022",
+      "runs_kept": 2
+    }
+  },
+  "latency_hardware": "AMD Ryzen 7 5800X 8-Core Processor, 16 logical cores, Windows; onnxruntime 1.24.4",
+  "stage_times": [
+    {
+      "stage": "defects",
+      "ms": [
+        104.61220001646628,
+        0.4883838736380541
+      ]
+    },
+    {
+      "stage": "black_level",
+      "ms": [
+        83.05553335230798,
+        2.4211052295855935
+      ]
+    },
+    {
+      "stage": "denoise_raw",
+      "ms": [
+        973.4005333157256,
+        2.342761195335891
+      ]
+    },
+    {
+      "stage": "shading",
+      "ms": [
+        28.063099986563127,
+        0.2534117744402225
+      ]
+    },
+    {
+      "stage": "white_balance",
+      "ms": [
+        35.057933341401316,
+        0.3732529592778456
+      ]
+    },
+    {
+      "stage": "demosaic",
+      "ms": [
+        1311.4153333396341,
+        10.623194065324915
+      ]
+    },
+    {
+      "stage": "denoise",
+      "ms": [
+        0.02109996664027373,
+        0.0074101445673280175
+      ]
+    },
+    {
+      "stage": "color_matrix",
+      "ms": [
+        84.2200667054082,
+        0.3559893897307521
+      ]
+    },
+    {
+      "stage": "tone_and_encode",
+      "ms": [
+        1239.5098333169396,
+        4.202444333787296
+      ]
+    },
+    {
+      "stage": "sharpen",
+      "ms": [
+        484.4452999920274,
+        5.793281772591033
+      ]
+    }
+  ],
+  "detector": [
+    {
+      "version": "phone",
+      "objects": 55,
+      "mean_conf": [
+        0.7909730218705676,
+        0.026649276788905822
+      ],
+      "agreement": null
+    },
+    {
+      "version": "my_isp",
+      "objects": 54,
+      "mean_conf": [
+        0.799618062852394,
+        0.022142246822628355
+      ],
+      "agreement": [
+        0.9832167832167833,
+        0.010326638197333721
+      ]
+    },
+    {
+      "version": "raw_min",
+      "objects": 49,
+      "mean_conf": [
+        0.8119935260996932,
+        0.024169663701560574
+      ],
+      "agreement": [
+        0.9388888888888889,
+        0.03210224134187221
+      ]
+    },
+    {
+      "version": "my_isp, NLM instead of learned",
+      "objects": 56,
+      "mean_conf": [
+        0.786908515663374,
+        0.0243506271267227
+      ],
+      "agreement": [
+        0.9454390054390055,
+        0.02039889795810122
+      ]
+    },
+    {
+      "version": "my_isp, no denoising",
+      "objects": 51,
+      "mean_conf": [
+        0.7848663770030072,
+        0.02347526643544629
+      ],
+      "agreement": [
+        0.9259085841694539,
+        0.0227157579006901
+      ]
+    },
+    {
+      "version": "my_isp, no sharpening",
+      "objects": 54,
+      "mean_conf": [
+        0.8023131019089902,
+        0.022559724711343716
+      ],
+      "agreement": [
+        0.9832167832167833,
+        0.010326638197333721
+      ]
+    },
+    {
+      "version": "my_isp, no tone curve",
+      "objects": 54,
+      "mean_conf": [
+        0.7992614976139296,
+        0.021874925881373877
+      ],
+      "agreement": [
+        0.9832167832167833,
+        0.010326638197333721
+      ]
+    },
+    {
+      "version": "my_isp, no color matrix",
+      "objects": 54,
+      "mean_conf": [
+        0.7902612358449943,
+        0.023371535690071766
+      ],
+      "agreement": [
+        0.9498834498834497,
+        0.030746888031591847
+      ]
+    }
+  ],
+  "detector_info": {
+    "model": "YOLOv8m (Ultralytics 8.4.224, COCO-pretrained)",
+    "threshold": 0.5,
+    "input_size": 640,
+    "n_scenes": 10,
+    "agreement_metric": "F1 at IoU 0.5, same class",
+    "uncertainty": "bootstrap s.d. of the mean over scenes (2000 resamples)",
+    "mean_conf_definition": "mean over scenes of each scene's mean confidence (scenes with no detection left out)",
+    "extra_rotation": {
+      "IMG_1759": 1,
+      "IMG_1761": 1
+    }
+  },
+  "detector_scenes": [
+    {
+      "scene": "IMG_1748",
+      "iso": 160,
+      "exposure_s": 0.016666666666666666,
+      "extra_rot90": 0,
+      "detections": {
+        "phone": [
+          {
+            "cls": "apple",
+            "conf": 0.8868362307548523,
+            "box": [
+              1911.7169189453125,
+              1203.821533203125,
+              2474.740234375,
+              1786.9383544921875
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.8831687569618225,
+            "box": [
+              2489.9404296875,
+              1578.1195068359375,
+              3020.233154296875,
+              2238.91552734375
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.8456799983978271,
+            "box": [
+              1383.029052734375,
+              1406.7060546875,
+              1895.0458984375,
+              1934.7593994140625
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.8351650238037109,
+            "box": [
+              1880.9166259765625,
+              1798.231689453125,
+              2495.935546875,
+              2386.654052734375
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.6980091333389282,
+            "box": [
+              0.37285923957824707,
+              3200.222412109375,
+              301.83935546875,
+              3880.238525390625
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.6973851919174194,
+            "box": [
+              1723.447509765625,
+              3217.005615234375,
+              2545.008544921875,
+              4029.682861328125
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.6927067637443542,
+            "box": [
+              1319.1356201171875,
+              1938.254150390625,
+              1841.2667236328125,
+              2388.875
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.6782979965209961,
+            "box": [
+              352.25543212890625,
+              2044.467041015625,
+              1062.1680908203125,
+              2710.838623046875
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.659783124923706,
+            "box": [
+              63.21416091918945,
+              1410.7374267578125,
+              581.4322509765625,
+              1970.056396484375
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.6269696950912476,
+            "box": [
+              916.6712646484375,
+              1614.9339599609375,
+              1416.64111328125,
+              2084.26806640625
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.5832008123397827,
+            "box": [
+              2195.767333984375,
+              2629.3115234375,
+              3019.36328125,
+              3433.919677734375
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.5189809203147888,
+            "box": [
+              1382.685546875,
+              913.2191772460938,
+              1901.73486328125,
+              1435.455810546875
+            ]
+          }
+        ],
+        "raw_min": [
+          {
+            "cls": "apple",
+            "conf": 0.8875510692596436,
+            "box": [
+              2489.923583984375,
+              1579.3978271484375,
+              3020.5498046875,
+              2239.412109375
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.881112813949585,
+            "box": [
+              1910.4022216796875,
+              1206.6048583984375,
+              2474.644775390625,
+              1786.943359375
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.8599028587341309,
+            "box": [
+              1881.463623046875,
+              1798.0238037109375,
+              2495.325927734375,
+              2387.253662109375
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.7944653034210205,
+            "box": [
+              1381.5670166015625,
+              1409.2728271484375,
+              1897.79150390625,
+              1936.6595458984375
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.7123209238052368,
+            "box": [
+              2197.453857421875,
+              2633.02587890625,
+              3020.55712890625,
+              3434.816650390625
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.5880232453346252,
+            "box": [
+              2501.657470703125,
+              2257.221435546875,
+              3021.281982421875,
+              2913.134765625
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.581449568271637,
+            "box": [
+              65.79701232910156,
+              1411.59619140625,
+              582.4115600585938,
+              1971.004150390625
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.5208706855773926,
+            "box": [
+              1379.1312255859375,
+              914.0670776367188,
+              1904.2022705078125,
+              1441.282958984375
+            ]
+          }
+        ],
+        "my_isp": [
+          {
+            "cls": "apple",
+            "conf": 0.8888739943504333,
+            "box": [
+              2488.7890625,
+              1578.9974365234375,
+              3020.564208984375,
+              2239.29931640625
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.8840510845184326,
+            "box": [
+              1911.8026123046875,
+              1203.6241455078125,
+              2474.621826171875,
+              1786.9217529296875
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.8639092445373535,
+            "box": [
+              1383.4259033203125,
+              1406.86474609375,
+              1896.7440185546875,
+              1935.369384765625
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.7887766361236572,
+            "box": [
+              1882.771240234375,
+              1797.1217041015625,
+              2498.09375,
+              2386.240478515625
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.7190436720848083,
+            "box": [
+              66.82377624511719,
+              1412.0419921875,
+              583.8569946289062,
+              1970.0633544921875
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.6611688733100891,
+            "box": [
+              916.8917846679688,
+              1615.4158935546875,
+              1416.642822265625,
+              2085.856689453125
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.6579545140266418,
+            "box": [
+              352.89447021484375,
+              2045.9078369140625,
+              1062.022216796875,
+              2713.71337890625
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.654395580291748,
+            "box": [
+              0.42122888565063477,
+              3195.48583984375,
+              299.7957763671875,
+              3883.074951171875
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.6134204268455505,
+            "box": [
+              1725.0626220703125,
+              3219.25,
+              2549.689208984375,
+              4030.0
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.5543875098228455,
+            "box": [
+              1382.1365966796875,
+              911.5014038085938,
+              1904.7659912109375,
+              1438.3519287109375
+            ]
+          }
+        ],
+        "my_isp, NLM instead of learned": [
+          {
+            "cls": "apple",
+            "conf": 0.8931005597114563,
+            "box": [
+              2489.253662109375,
+              1578.835693359375,
+              3020.5390625,
+              2238.8818359375
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.8847180604934692,
+            "box": [
+              1912.24169921875,
+              1204.2369384765625,
+              2472.618896484375,
+              1787.4761962890625
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.8729628324508667,
+            "box": [
+              1384.2637939453125,
+              1406.4715576171875,
+              1895.7264404296875,
+              1935.133056640625
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.8401559591293335,
+            "box": [
+              1882.7869873046875,
+              1797.511474609375,
+              2497.306396484375,
+              2386.81689453125
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.776545524597168,
+            "box": [
+              64.52037811279297,
+              1410.00439453125,
+              583.2047119140625,
+              1970.0718994140625
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.6434419751167297,
+            "box": [
+              0.4234864413738251,
+              3195.591796875,
+              302.4779357910156,
+              3880.0517578125
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.6402308940887451,
+            "box": [
+              1725.0760498046875,
+              3219.359619140625,
+              2548.7734375,
+              4030.0
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.6333823800086975,
+            "box": [
+              353.6609802246094,
+              2040.4293212890625,
+              1063.1016845703125,
+              2711.255126953125
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.590503454208374,
+            "box": [
+              917.0991821289062,
+              1615.6943359375,
+              1416.9949951171875,
+              2084.62939453125
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.570460319519043,
+            "box": [
+              1382.7564697265625,
+              911.3884887695312,
+              1902.0274658203125,
+              1437.3807373046875
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.5557733774185181,
+            "box": [
+              2199.59716796875,
+              2631.48876953125,
+              3020.8056640625,
+              3433.40234375
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.5199238657951355,
+            "box": [
+              1319.908203125,
+              1936.8944091796875,
+              1841.3885498046875,
+              2390.33447265625
+            ]
+          }
+        ],
+        "my_isp, no denoising": [
+          {
+            "cls": "apple",
+            "conf": 0.891834020614624,
+            "box": [
+              2489.59033203125,
+              1579.251220703125,
+              3020.548828125,
+              2238.16552734375
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.8883583545684814,
+            "box": [
+              1912.0208740234375,
+              1203.9637451171875,
+              2473.892578125,
+              1785.23095703125
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.8575877547264099,
+            "box": [
+              1383.204833984375,
+              1407.269287109375,
+              1896.2236328125,
+              1935.2659912109375
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.8145779967308044,
+            "box": [
+              1882.579833984375,
+              1797.5660400390625,
+              2497.551025390625,
+              2386.491455078125
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.7344993352890015,
+            "box": [
+              352.7060546875,
+              2045.718017578125,
+              1062.262939453125,
+              2712.742431640625
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.7149033546447754,
+            "box": [
+              66.05322265625,
+              1411.1597900390625,
+              582.5218505859375,
+              1971.637939453125
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.6842965483665466,
+            "box": [
+              1726.770751953125,
+              3220.0498046875,
+              2549.2646484375,
+              4029.343505859375
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.6087096929550171,
+            "box": [
+              0.44956859946250916,
+              3197.970947265625,
+              300.34893798828125,
+              3882.966552734375
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.5913188457489014,
+            "box": [
+              917.3850708007812,
+              1615.6019287109375,
+              1415.76611328125,
+              2085.90283203125
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.5556554198265076,
+            "box": [
+              1382.2413330078125,
+              912.1112060546875,
+              1903.496337890625,
+              1436.3006591796875
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.5457947850227356,
+            "box": [
+              2198.764892578125,
+              2631.6484375,
+              3021.122802734375,
+              3435.245849609375
+            ]
+          }
+        ],
+        "my_isp, no sharpening": [
+          {
+            "cls": "apple",
+            "conf": 0.8886644840240479,
+            "box": [
+              2488.831787109375,
+              1579.0628662109375,
+              3020.55419921875,
+              2239.416015625
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.8797941207885742,
+            "box": [
+              1911.8421630859375,
+              1203.677001953125,
+              2474.329345703125,
+              1787.1622314453125
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.8570894002914429,
+            "box": [
+              1383.399658203125,
+              1406.7843017578125,
+              1896.79638671875,
+              1935.50048828125
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.7826586961746216,
+            "box": [
+              1881.4478759765625,
+              1797.75244140625,
+              2495.931884765625,
+              2385.832275390625
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.7301055788993835,
+            "box": [
+              66.45958709716797,
+              1412.2664794921875,
+              583.7950439453125,
+              1970.3968505859375
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.636680543422699,
+            "box": [
+              916.787353515625,
+              1615.494384765625,
+              1416.733154296875,
+              2085.66455078125
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.6363115906715393,
+            "box": [
+              0.42562395334243774,
+              3193.560546875,
+              301.2925720214844,
+              3883.44775390625
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.6295571327209473,
+            "box": [
+              352.28082275390625,
+              2049.367919921875,
+              1062.1771240234375,
+              2714.283203125
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.5931518077850342,
+            "box": [
+              1724.760986328125,
+              3219.21484375,
+              2549.37841796875,
+              4030.0
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.535601794719696,
+            "box": [
+              1382.0506591796875,
+              911.3773193359375,
+              1904.62646484375,
+              1438.6903076171875
+            ]
+          }
+        ],
+        "my_isp, no tone curve": [
+          {
+            "cls": "apple",
+            "conf": 0.8872950673103333,
+            "box": [
+              1912.3475341796875,
+              1203.293701171875,
+              2474.917724609375,
+              1786.586669921875
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.8853935599327087,
+            "box": [
+              2489.048828125,
+              1579.12451171875,
+              3020.60986328125,
+              2239.232421875
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.8674688935279846,
+            "box": [
+              1383.521484375,
+              1406.928466796875,
+              1896.60888671875,
+              1935.2198486328125
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.8096796870231628,
+            "box": [
+              1881.9892578125,
+              1798.0687255859375,
+              2495.889892578125,
+              2385.841064453125
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.7231394052505493,
+            "box": [
+              353.6956481933594,
+              2045.1116943359375,
+              1061.9512939453125,
+              2713.0458984375
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.6803354620933533,
+            "box": [
+              916.89111328125,
+              1615.464599609375,
+              1416.5533447265625,
+              2085.491943359375
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.6782692670822144,
+            "box": [
+              65.377685546875,
+              1411.9366455078125,
+              582.2826538085938,
+              1971.134033203125
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.6350347995758057,
+            "box": [
+              0.437920480966568,
+              3196.986083984375,
+              299.02264404296875,
+              3882.001220703125
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.609820544719696,
+            "box": [
+              1725.3135986328125,
+              3219.34423828125,
+              2548.8095703125,
+              4030.0
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.5176466107368469,
+            "box": [
+              1320.5030517578125,
+              1937.5908203125,
+              1844.08056640625,
+              2390.076416015625
+            ]
+          }
+        ],
+        "my_isp, no color matrix": [
+          {
+            "cls": "apple",
+            "conf": 0.8858620524406433,
+            "box": [
+              2489.77001953125,
+              1579.3828125,
+              3020.515380859375,
+              2239.939453125
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.8786489963531494,
+            "box": [
+              1909.8355712890625,
+              1206.276123046875,
+              2473.35693359375,
+              1787.2857666015625
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.8373723030090332,
+            "box": [
+              1881.115478515625,
+              1797.92138671875,
+              2495.342041015625,
+              2387.56884765625
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.785118818283081,
+            "box": [
+              1381.7010498046875,
+              1409.4019775390625,
+              1897.833740234375,
+              1936.922119140625
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.7146191000938416,
+            "box": [
+              2197.931396484375,
+              2633.941650390625,
+              3021.027099609375,
+              3435.27197265625
+            ]
+          },
+          {
+            "cls": "remote",
+            "conf": 0.5528443455696106,
+            "box": [
+              110.5333480834961,
+              665.8751220703125,
+              477.8126525878906,
+              1128.638916015625
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.5526769161224365,
+            "box": [
+              2501.51416015625,
+              2256.864013671875,
+              3021.231689453125,
+              2900.293212890625
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.5234562754631042,
+            "box": [
+              1379.3192138671875,
+              914.6063232421875,
+              1905.1085205078125,
+              1440.98095703125
+            ]
+          },
+          {
+            "cls": "apple",
+            "conf": 0.5232968926429749,
+            "box": [
+              66.01580810546875,
+              1410.9725341796875,
+              582.5416259765625,
+              1971.20458984375
+            ]
+          }
+        ]
+      },
+      "f1_vs_phone": {
+        "phone": 1.0,
+        "raw_min": 0.7,
+        "my_isp": 0.9090909090909091,
+        "my_isp, NLM instead of learned": 1.0,
+        "my_isp, no denoising": 0.9565217391304348,
+        "my_isp, no sharpening": 0.9090909090909091,
+        "my_isp, no tone curve": 0.9090909090909091,
+        "my_isp, no color matrix": 0.6666666666666666
+      }
+    },
+    {
+      "scene": "IMG_1751",
+      "iso": 125,
+      "exposure_s": 0.008333333333333333,
+      "extra_rot90": 0,
+      "detections": {
+        "phone": [
+          {
+            "cls": "toothbrush",
+            "conf": 0.8714505434036255,
+            "box": [
+              82.98797607421875,
+              2183.31201171875,
+              1458.6488037109375,
+              2471.875
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.837633490562439,
+            "box": [
+              2.6314616203308105,
+              3007.132568359375,
+              1028.7548828125,
+              3420.443359375
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.8159717321395874,
+            "box": [
+              4.392077922821045,
+              2434.948974609375,
+              1472.708251953125,
+              2721.40234375
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.7869461178779602,
+            "box": [
+              89.11751556396484,
+              3359.08544921875,
+              1151.180908203125,
+              3715.124755859375
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.7189701199531555,
+            "box": [
+              3.934703826904297,
+              2734.696044921875,
+              1347.8663330078125,
+              3052.13818359375
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.6223405599594116,
+            "box": [
+              4.7402238845825195,
+              3457.131103515625,
+              1215.9482421875,
+              3973.31201171875
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.6073445677757263,
+            "box": [
+              186.9987335205078,
+              2001.94580078125,
+              1459.7877197265625,
+              2275.465087890625
+            ]
+          }
+        ],
+        "raw_min": [
+          {
+            "cls": "toothbrush",
+            "conf": 0.9122341871261597,
+            "box": [
+              99.5758285522461,
+              2179.049560546875,
+              1455.360595703125,
+              2471.0234375
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.8737466335296631,
+            "box": [
+              6.638792037963867,
+              3010.333251953125,
+              1035.0914306640625,
+              3512.140869140625
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.8648183941841125,
+            "box": [
+              0.29780706763267517,
+              2431.993408203125,
+              1471.96728515625,
+              2730.8837890625
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.8208193778991699,
+            "box": [
+              132.24632263183594,
+              3389.009033203125,
+              1161.18896484375,
+              3718.4580078125
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.7639760971069336,
+            "box": [
+              8.002652168273926,
+              2735.823974609375,
+              1350.955810546875,
+              3054.057861328125
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.7006829977035522,
+            "box": [
+              199.23004150390625,
+              2002.201416015625,
+              1450.965087890625,
+              2273.735595703125
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.5107989311218262,
+            "box": [
+              4.330018520355225,
+              3459.536376953125,
+              1217.632568359375,
+              3949.580322265625
+            ]
+          }
+        ],
+        "my_isp": [
+          {
+            "cls": "toothbrush",
+            "conf": 0.8976768851280212,
+            "box": [
+              94.23710632324219,
+              2179.89013671875,
+              1439.9022216796875,
+              2471.937744140625
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.8684007525444031,
+            "box": [
+              4.704967498779297,
+              3011.199462890625,
+              1037.099609375,
+              3512.9091796875
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.8517299294471741,
+            "box": [
+              126.01081848144531,
+              3389.6923828125,
+              1164.4146728515625,
+              3715.45556640625
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.7954752445220947,
+            "box": [
+              1.7400578260421753,
+              2730.911865234375,
+              1337.49658203125,
+              3052.25732421875
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.7612361907958984,
+            "box": [
+              2.862982749938965,
+              2430.727783203125,
+              1492.723876953125,
+              2732.31982421875
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.7072572112083435,
+            "box": [
+              1.6443753242492676,
+              3458.366455078125,
+              1227.5452880859375,
+              3994.5048828125
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.5634544491767883,
+            "box": [
+              188.92625427246094,
+              2000.560302734375,
+              1448.7197265625,
+              2268.1220703125
+            ]
+          }
+        ],
+        "my_isp, NLM instead of learned": [
+          {
+            "cls": "toothbrush",
+            "conf": 0.9171713590621948,
+            "box": [
+              6.719583988189697,
+              3011.720458984375,
+              1033.7923583984375,
+              3507.622314453125
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.9077416062355042,
+            "box": [
+              88.75928497314453,
+              2177.744384765625,
+              1445.20068359375,
+              2472.218994140625
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.8548718690872192,
+            "box": [
+              125.79082489013672,
+              3383.896240234375,
+              1156.6036376953125,
+              3710.712646484375
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.825226902961731,
+            "box": [
+              4.13048791885376,
+              2431.1630859375,
+              1492.84765625,
+              2737.60888671875
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.7430764436721802,
+            "box": [
+              3.9860033988952637,
+              2735.081298828125,
+              1369.341064453125,
+              3053.7080078125
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.5843214392662048,
+            "box": [
+              190.36907958984375,
+              1998.6494140625,
+              1432.5257568359375,
+              2273.205322265625
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.5471082329750061,
+            "box": [
+              1.4710708856582642,
+              3459.14501953125,
+              902.5923461914062,
+              3960.3017578125
+            ]
+          }
+        ],
+        "my_isp, no denoising": [
+          {
+            "cls": "toothbrush",
+            "conf": 0.8587431311607361,
+            "box": [
+              114.41382598876953,
+              2176.22705078125,
+              1428.0916748046875,
+              2470.0830078125
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.7910780906677246,
+            "box": [
+              100.48558044433594,
+              3379.767822265625,
+              1158.588134765625,
+              3721.760498046875
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.7598204016685486,
+            "box": [
+              2.3910064697265625,
+              3009.366943359375,
+              1038.8726806640625,
+              3510.0732421875
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.7308230400085449,
+            "box": [
+              7.917825222015381,
+              2738.802001953125,
+              1328.90576171875,
+              3051.683349609375
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.6248651146888733,
+            "box": [
+              5.447371482849121,
+              3461.924560546875,
+              1224.3607177734375,
+              3948.09619140625
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.6097445487976074,
+            "box": [
+              0.0,
+              2435.908935546875,
+              1486.35107421875,
+              2747.89697265625
+            ]
+          }
+        ],
+        "my_isp, no sharpening": [
+          {
+            "cls": "toothbrush",
+            "conf": 0.8960053324699402,
+            "box": [
+              93.99934387207031,
+              2179.72412109375,
+              1445.82568359375,
+              2472.325927734375
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.8751097917556763,
+            "box": [
+              5.2751240730285645,
+              3011.150634765625,
+              1036.0791015625,
+              3511.979736328125
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.8430994749069214,
+            "box": [
+              134.47439575195312,
+              3388.90478515625,
+              1164.72412109375,
+              3715.99951171875
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.8360229134559631,
+            "box": [
+              3.5884790420532227,
+              2430.67724609375,
+              1479.2528076171875,
+              2729.2490234375
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.7821635603904724,
+            "box": [
+              0.7896690964698792,
+              2732.088134765625,
+              1344.632568359375,
+              3052.025146484375
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.6635037064552307,
+            "box": [
+              1.6706016063690186,
+              3459.82470703125,
+              1218.511474609375,
+              3992.01904296875
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.5855238437652588,
+            "box": [
+              189.52767944335938,
+              2000.62255859375,
+              1450.4710693359375,
+              2271.50732421875
+            ]
+          }
+        ],
+        "my_isp, no tone curve": [
+          {
+            "cls": "toothbrush",
+            "conf": 0.903178870677948,
+            "box": [
+              97.85633087158203,
+              2179.38427734375,
+              1453.832275390625,
+              2471.924072265625
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.8754439353942871,
+            "box": [
+              5.094038009643555,
+              3010.25341796875,
+              1036.0731201171875,
+              3512.51416015625
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.849270224571228,
+            "box": [
+              127.50897979736328,
+              3389.1220703125,
+              1165.7220458984375,
+              3716.49560546875
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.7980137467384338,
+            "box": [
+              2.427608013153076,
+              2739.889404296875,
+              1364.301025390625,
+              3054.32763671875
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.7920528650283813,
+            "box": [
+              3.22160005569458,
+              2430.217041015625,
+              1491.7723388671875,
+              2733.308349609375
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.7264171242713928,
+            "box": [
+              1.546579360961914,
+              3460.302734375,
+              1231.3697509765625,
+              3988.552978515625
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.6444213390350342,
+            "box": [
+              212.2755889892578,
+              2000.8958740234375,
+              1430.7794189453125,
+              2270.940185546875
+            ]
+          }
+        ],
+        "my_isp, no color matrix": [
+          {
+            "cls": "toothbrush",
+            "conf": 0.9147458076477051,
+            "box": [
+              97.54122924804688,
+              2179.799072265625,
+              1463.3486328125,
+              2472.11962890625
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.8695318102836609,
+            "box": [
+              7.542588233947754,
+              3011.910888671875,
+              1033.114013671875,
+              3512.888427734375
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.8576355576515198,
+            "box": [
+              114.0008316040039,
+              3389.387451171875,
+              1163.561279296875,
+              3715.86962890625
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.7744373083114624,
+            "box": [
+              7.518956184387207,
+              2427.52978515625,
+              1500.690673828125,
+              2737.90087890625
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.7520104646682739,
+            "box": [
+              2.1216351985931396,
+              3457.763427734375,
+              1226.0985107421875,
+              3988.216796875
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.7114993929862976,
+            "box": [
+              1.1145669221878052,
+              2730.869384765625,
+              1356.2762451171875,
+              3052.248291015625
+            ]
+          },
+          {
+            "cls": "toothbrush",
+            "conf": 0.6727007627487183,
+            "box": [
+              191.13681030273438,
+              2001.431640625,
+              1440.139404296875,
+              2271.962890625
+            ]
+          }
+        ]
+      },
+      "f1_vs_phone": {
+        "phone": 1.0,
+        "raw_min": 1.0,
+        "my_isp": 1.0,
+        "my_isp, NLM instead of learned": 1.0,
+        "my_isp, no denoising": 0.9230769230769231,
+        "my_isp, no sharpening": 1.0,
+        "my_isp, no tone curve": 1.0,
+        "my_isp, no color matrix": 1.0
+      }
+    },
+    {
+      "scene": "IMG_1758",
+      "iso": 1000,
+      "exposure_s": 0.03333333333333333,
+      "extra_rot90": 0,
+      "detections": {
+        "phone": [
+          {
+            "cls": "car",
+            "conf": 0.7678119540214539,
+            "box": [
+              0.1253671646118164,
+              3381.17138671875,
+              372.2492980957031,
+              3569.825439453125
+            ]
+          },
+          {
+            "cls": "stop sign",
+            "conf": 0.7633885145187378,
+            "box": [
+              1952.36181640625,
+              2936.33642578125,
+              2121.47509765625,
+              3166.1708984375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7201382517814636,
+            "box": [
+              1902.662109375,
+              3291.860595703125,
+              2339.058837890625,
+              3652.04296875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6919286847114563,
+            "box": [
+              1234.953857421875,
+              3352.344970703125,
+              1421.462890625,
+              3564.760009765625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6540831923484802,
+            "box": [
+              338.8089599609375,
+              3388.6865234375,
+              542.3402709960938,
+              3492.08837890625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6027584671974182,
+            "box": [
+              1385.458740234375,
+              3293.5849609375,
+              1924.0731201171875,
+              3644.467529296875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.51374351978302,
+            "box": [
+              1068.134765625,
+              3341.271728515625,
+              1308.2239990234375,
+              3484.976806640625
+            ]
+          }
+        ],
+        "raw_min": [
+          {
+            "cls": "car",
+            "conf": 0.8297633528709412,
+            "box": [
+              1905.8934326171875,
+              3293.380859375,
+              2336.891357421875,
+              3654.15380859375
+            ]
+          },
+          {
+            "cls": "stop sign",
+            "conf": 0.8177542090415955,
+            "box": [
+              1951.9296875,
+              2940.209228515625,
+              2121.453857421875,
+              3163.41650390625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7703666090965271,
+            "box": [
+              1236.3475341796875,
+              3353.857666015625,
+              1420.5406494140625,
+              3564.85986328125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.752819299697876,
+            "box": [
+              0.0,
+              3380.07568359375,
+              377.1056213378906,
+              3570.052490234375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6674440503120422,
+            "box": [
+              338.56915283203125,
+              3385.802001953125,
+              540.8829345703125,
+              3490.427734375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.5704105496406555,
+            "box": [
+              1070.4735107421875,
+              3341.44921875,
+              1302.475341796875,
+              3484.536376953125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.5046051740646362,
+            "box": [
+              1384.9102783203125,
+              3294.197998046875,
+              1922.4647216796875,
+              3647.62255859375
+            ]
+          }
+        ],
+        "my_isp": [
+          {
+            "cls": "stop sign",
+            "conf": 0.8174042105674744,
+            "box": [
+              1952.7835693359375,
+              2936.14404296875,
+              2120.503173828125,
+              3163.77392578125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7656727433204651,
+            "box": [
+              1236.92822265625,
+              3356.442626953125,
+              1421.61376953125,
+              3564.022705078125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7418016791343689,
+            "box": [
+              1904.8912353515625,
+              3291.24169921875,
+              2318.50341796875,
+              3651.781005859375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.71694415807724,
+            "box": [
+              0.6011139750480652,
+              3382.681396484375,
+              372.75244140625,
+              3571.32470703125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6860288977622986,
+            "box": [
+              1382.70166015625,
+              3293.762939453125,
+              1919.8111572265625,
+              3645.33642578125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6748819351196289,
+            "box": [
+              349.31646728515625,
+              3386.505126953125,
+              538.5595092773438,
+              3491.3212890625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.5945983529090881,
+            "box": [
+              1069.0762939453125,
+              3340.43310546875,
+              1300.4781494140625,
+              3487.102783203125
+            ]
+          }
+        ],
+        "my_isp, NLM instead of learned": [
+          {
+            "cls": "stop sign",
+            "conf": 0.8458231091499329,
+            "box": [
+              1951.86328125,
+              2936.595458984375,
+              2119.85595703125,
+              3164.520263671875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7389160394668579,
+            "box": [
+              1906.385498046875,
+              3291.963623046875,
+              2328.32470703125,
+              3650.348876953125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.736506462097168,
+            "box": [
+              1237.109619140625,
+              3355.54638671875,
+              1417.7567138671875,
+              3565.193603515625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7322610020637512,
+            "box": [
+              0.0,
+              3382.70068359375,
+              373.08721923828125,
+              3568.635986328125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6257003545761108,
+            "box": [
+              344.8450927734375,
+              3384.524169921875,
+              538.634521484375,
+              3488.13525390625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.5904697775840759,
+            "box": [
+              1069.908447265625,
+              3338.346435546875,
+              1299.879638671875,
+              3485.751953125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.5793859958648682,
+            "box": [
+              1388.364990234375,
+              3293.167236328125,
+              1918.1883544921875,
+              3642.963623046875
+            ]
+          }
+        ],
+        "my_isp, no denoising": [
+          {
+            "cls": "car",
+            "conf": 0.8112937808036804,
+            "box": [
+              1903.60888671875,
+              3293.841064453125,
+              2333.760986328125,
+              3653.22021484375
+            ]
+          },
+          {
+            "cls": "stop sign",
+            "conf": 0.8037052750587463,
+            "box": [
+              1951.5892333984375,
+              2944.08447265625,
+              2120.508544921875,
+              3162.722900390625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7605704069137573,
+            "box": [
+              1237.135498046875,
+              3355.21435546875,
+              1419.922607421875,
+              3566.391845703125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6764329075813293,
+            "box": [
+              0.5966708660125732,
+              3379.71923828125,
+              372.2955322265625,
+              3571.40283203125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6544382572174072,
+            "box": [
+              1387.71630859375,
+              3293.235595703125,
+              1917.0521240234375,
+              3646.687744140625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6125615835189819,
+            "box": [
+              340.556884765625,
+              3381.937744140625,
+              537.2332763671875,
+              3487.95458984375
+            ]
+          }
+        ],
+        "my_isp, no sharpening": [
+          {
+            "cls": "stop sign",
+            "conf": 0.8155180811882019,
+            "box": [
+              1952.488525390625,
+              2935.65966796875,
+              2120.75146484375,
+              3164.446533203125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7682669162750244,
+            "box": [
+              1236.188720703125,
+              3355.966796875,
+              1419.449951171875,
+              3563.084228515625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7352124452590942,
+            "box": [
+              1904.1549072265625,
+              3291.456298828125,
+              2318.822998046875,
+              3651.508056640625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7212277054786682,
+            "box": [
+              0.6761181354522705,
+              3382.783203125,
+              373.6331787109375,
+              3571.8271484375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6908194422721863,
+            "box": [
+              1383.0281982421875,
+              3294.200439453125,
+              1919.4783935546875,
+              3645.108154296875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6869868636131287,
+            "box": [
+              348.6465759277344,
+              3386.5888671875,
+              538.4339599609375,
+              3491.489501953125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6297730803489685,
+            "box": [
+              1069.3109130859375,
+              3339.735107421875,
+              1301.669921875,
+              3486.970703125
+            ]
+          }
+        ],
+        "my_isp, no tone curve": [
+          {
+            "cls": "stop sign",
+            "conf": 0.8347871899604797,
+            "box": [
+              1953.078125,
+              2936.449951171875,
+              2121.387451171875,
+              3163.738525390625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7852450609207153,
+            "box": [
+              1236.015625,
+              3354.99072265625,
+              1420.1875,
+              3563.16259765625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7684000730514526,
+            "box": [
+              0.3461526930332184,
+              3381.678955078125,
+              374.8554382324219,
+              3571.06640625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7620327472686768,
+            "box": [
+              1903.5379638671875,
+              3292.89892578125,
+              2322.262939453125,
+              3649.90234375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6771007180213928,
+            "box": [
+              1382.798095703125,
+              3292.925048828125,
+              1921.560302734375,
+              3644.454833984375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6766242980957031,
+            "box": [
+              344.5702819824219,
+              3386.701416015625,
+              538.7095336914062,
+              3490.290771484375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6404507756233215,
+            "box": [
+              1069.7032470703125,
+              3338.810302734375,
+              1304.2763671875,
+              3486.6630859375
+            ]
+          }
+        ],
+        "my_isp, no color matrix": [
+          {
+            "cls": "stop sign",
+            "conf": 0.8398410081863403,
+            "box": [
+              1953.1455078125,
+              2937.217529296875,
+              2120.195068359375,
+              3165.25927734375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7533987760543823,
+            "box": [
+              1235.8291015625,
+              3356.64013671875,
+              1420.6602783203125,
+              3564.349609375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7494868636131287,
+            "box": [
+              1904.7305908203125,
+              3290.87548828125,
+              2330.208984375,
+              3653.331787109375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7252203226089478,
+            "box": [
+              0.5784662365913391,
+              3382.820068359375,
+              373.65521240234375,
+              3570.35205078125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6791306734085083,
+            "box": [
+              345.6564025878906,
+              3386.488525390625,
+              539.0036010742188,
+              3490.370849609375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.568243145942688,
+            "box": [
+              1383.675048828125,
+              3293.902099609375,
+              1920.1473388671875,
+              3645.037353515625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.5562385320663452,
+            "box": [
+              1068.6136474609375,
+              3342.01416015625,
+              1302.0963134765625,
+              3486.596435546875
+            ]
+          }
+        ]
+      },
+      "f1_vs_phone": {
+        "phone": 1.0,
+        "raw_min": 1.0,
+        "my_isp": 1.0,
+        "my_isp, NLM instead of learned": 1.0,
+        "my_isp, no denoising": 0.9230769230769231,
+        "my_isp, no sharpening": 1.0,
+        "my_isp, no tone curve": 1.0,
+        "my_isp, no color matrix": 1.0
+      }
+    },
+    {
+      "scene": "IMG_1759",
+      "iso": 800,
+      "exposure_s": 0.03333333333333333,
+      "extra_rot90": 1,
+      "detections": {
+        "phone": [
+          {
+            "cls": "car",
+            "conf": 0.8294178247451782,
+            "box": [
+              1192.162109375,
+              2751.907470703125,
+              1616.0694580078125,
+              2891.38720703125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.8016680479049683,
+            "box": [
+              619.7151489257812,
+              2794.102783203125,
+              1208.402099609375,
+              3009.3095703125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.758679986000061,
+            "box": [
+              2255.34814453125,
+              2757.912109375,
+              2880.412109375,
+              2975.06298828125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7496837973594666,
+            "box": [
+              2.0527586936950684,
+              2880.99267578125,
+              291.6351623535156,
+              3020.59765625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7467055916786194,
+            "box": [
+              1569.259033203125,
+              2738.658447265625,
+              1793.3707275390625,
+              2859.259765625
+            ]
+          },
+          {
+            "cls": "stop sign",
+            "conf": 0.7026500105857849,
+            "box": [
+              1505.4349365234375,
+              1022.1382446289062,
+              2633.92626953125,
+              2091.956787109375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6379676461219788,
+            "box": [
+              17.179536819458008,
+              2820.2890625,
+              580.7404174804688,
+              3020.929443359375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6237450838088989,
+            "box": [
+              1055.6883544921875,
+              2733.61328125,
+              1296.303955078125,
+              2841.4521484375
+            ]
+          }
+        ],
+        "raw_min": [
+          {
+            "cls": "car",
+            "conf": 0.8388084769248962,
+            "box": [
+              693.8799438476562,
+              2790.640380859375,
+              1207.3668212890625,
+              3007.00927734375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.8088283538818359,
+            "box": [
+              1192.9354248046875,
+              2752.436767578125,
+              1610.542236328125,
+              2890.473876953125
+            ]
+          },
+          {
+            "cls": "stop sign",
+            "conf": 0.7751423716545105,
+            "box": [
+              1515.00927734375,
+              1033.1748046875,
+              2613.128173828125,
+              2067.3759765625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7632341384887695,
+            "box": [
+              1.5129420757293701,
+              2883.658203125,
+              283.93048095703125,
+              3020.56494140625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7547537088394165,
+            "box": [
+              2248.9267578125,
+              2758.512451171875,
+              2882.6796875,
+              2969.685546875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6979861855506897,
+            "box": [
+              1578.2696533203125,
+              2738.97705078125,
+              1797.2755126953125,
+              2858.57177734375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6864708662033081,
+            "box": [
+              12.23968505859375,
+              2816.154296875,
+              592.5035400390625,
+              3020.978759765625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6501260995864868,
+            "box": [
+              1068.7288818359375,
+              2733.621826171875,
+              1300.6563720703125,
+              2839.262939453125
+            ]
+          }
+        ],
+        "my_isp": [
+          {
+            "cls": "car",
+            "conf": 0.8288736343383789,
+            "box": [
+              686.3656005859375,
+              2791.1650390625,
+              1209.028076171875,
+              3002.999267578125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.8131299018859863,
+            "box": [
+              1195.1143798828125,
+              2751.74853515625,
+              1607.6341552734375,
+              2892.931396484375
+            ]
+          },
+          {
+            "cls": "stop sign",
+            "conf": 0.8075572848320007,
+            "box": [
+              1434.784912109375,
+              1008.5662841796875,
+              2638.92919921875,
+              2099.136474609375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7804809808731079,
+            "box": [
+              2254.517578125,
+              2754.785400390625,
+              2880.78955078125,
+              2967.8583984375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7093448638916016,
+            "box": [
+              1557.9420166015625,
+              2738.382080078125,
+              1793.725830078125,
+              2859.674560546875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6879353523254395,
+            "box": [
+              15.323843955993652,
+              2818.608642578125,
+              592.4497680664062,
+              3020.9580078125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.679405152797699,
+            "box": [
+              1.3488808870315552,
+              2888.42333984375,
+              274.3831481933594,
+              3020.57421875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6637466549873352,
+            "box": [
+              1052.6015625,
+              2734.08935546875,
+              1302.3851318359375,
+              2845.5546875
+            ]
+          }
+        ],
+        "my_isp, NLM instead of learned": [
+          {
+            "cls": "stop sign",
+            "conf": 0.8085468411445618,
+            "box": [
+              1439.6854248046875,
+              1004.3720092773438,
+              2635.668701171875,
+              2098.688720703125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.8063085079193115,
+            "box": [
+              1196.168701171875,
+              2751.39794921875,
+              1608.6588134765625,
+              2891.40966796875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.8061798214912415,
+            "box": [
+              687.244873046875,
+              2791.609619140625,
+              1207.685791015625,
+              3008.670654296875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7117070555686951,
+            "box": [
+              1562.58935546875,
+              2738.05859375,
+              1788.4259033203125,
+              2859.14501953125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7111251950263977,
+            "box": [
+              2312.626708984375,
+              2761.12109375,
+              2880.632568359375,
+              2972.426513671875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6707837581634521,
+            "box": [
+              1064.1739501953125,
+              2733.2685546875,
+              1298.97412109375,
+              2841.8955078125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6532878279685974,
+            "box": [
+              18.52906608581543,
+              2812.300048828125,
+              577.63232421875,
+              3020.45263671875
+            ]
+          }
+        ],
+        "my_isp, no denoising": [
+          {
+            "cls": "stop sign",
+            "conf": 0.8568584322929382,
+            "box": [
+              1515.238525390625,
+              1030.98388671875,
+              2613.024169921875,
+              2063.739501953125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.8199189305305481,
+            "box": [
+              682.9512329101562,
+              2790.717041015625,
+              1207.42724609375,
+              3014.0576171875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.8050050735473633,
+            "box": [
+              1196.9932861328125,
+              2751.406005859375,
+              1607.697998046875,
+              2893.56591796875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7284581065177917,
+            "box": [
+              1562.777587890625,
+              2737.482177734375,
+              1789.748779296875,
+              2860.28662109375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6981542110443115,
+            "box": [
+              2305.80859375,
+              2755.08837890625,
+              2881.34619140625,
+              2970.78515625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.5765405893325806,
+            "box": [
+              10.396819114685059,
+              2810.84033203125,
+              609.5830078125,
+              3019.880859375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.568152129650116,
+            "box": [
+              1062.13671875,
+              2736.471435546875,
+              1301.751953125,
+              2843.03759765625
+            ]
+          }
+        ],
+        "my_isp, no sharpening": [
+          {
+            "cls": "car",
+            "conf": 0.8227839469909668,
+            "box": [
+              686.0709228515625,
+              2791.342529296875,
+              1209.0738525390625,
+              3003.135986328125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.8123831748962402,
+            "box": [
+              1194.5867919921875,
+              2751.960205078125,
+              1608.2371826171875,
+              2893.01513671875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7726747393608093,
+            "box": [
+              2253.398193359375,
+              2753.85107421875,
+              2880.90478515625,
+              2968.79052734375
+            ]
+          },
+          {
+            "cls": "stop sign",
+            "conf": 0.7643040418624878,
+            "box": [
+              1433.84716796875,
+              1008.1510620117188,
+              2638.250244140625,
+              2099.586669921875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7307791709899902,
+            "box": [
+              1.3876982927322388,
+              2890.654296875,
+              275.2657470703125,
+              3020.576904296875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.705440104007721,
+            "box": [
+              1560.8409423828125,
+              2738.259033203125,
+              1793.7918701171875,
+              2859.370849609375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6568048596382141,
+            "box": [
+              1053.438720703125,
+              2734.245849609375,
+              1302.81201171875,
+              2845.304443359375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6456400156021118,
+            "box": [
+              15.054668426513672,
+              2819.373046875,
+              591.0362548828125,
+              3020.94580078125
+            ]
+          }
+        ],
+        "my_isp, no tone curve": [
+          {
+            "cls": "car",
+            "conf": 0.840214192867279,
+            "box": [
+              685.5761108398438,
+              2791.88525390625,
+              1209.071533203125,
+              3003.8896484375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.8134617805480957,
+            "box": [
+              1195.822998046875,
+              2751.724609375,
+              1606.693359375,
+              2890.685546875
+            ]
+          },
+          {
+            "cls": "stop sign",
+            "conf": 0.7333242893218994,
+            "box": [
+              1500.79443359375,
+              1024.5714111328125,
+              2609.3330078125,
+              2072.242919921875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.729335367679596,
+            "box": [
+              2253.0341796875,
+              2753.67626953125,
+              2880.990478515625,
+              2966.815185546875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7253627777099609,
+            "box": [
+              1.240715742111206,
+              2887.753662109375,
+              275.3663635253906,
+              3020.5576171875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7212422490119934,
+            "box": [
+              1559.2490234375,
+              2739.32666015625,
+              1795.3480224609375,
+              2858.0302734375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.683281660079956,
+            "box": [
+              1062.9945068359375,
+              2733.5361328125,
+              1300.804931640625,
+              2842.960693359375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6600084900856018,
+            "box": [
+              18.94721794128418,
+              2819.2978515625,
+              589.213623046875,
+              3020.9404296875
+            ]
+          }
+        ],
+        "my_isp, no color matrix": [
+          {
+            "cls": "car",
+            "conf": 0.8278089165687561,
+            "box": [
+              684.7284545898438,
+              2792.54736328125,
+              1208.154541015625,
+              3003.51611328125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.8130179047584534,
+            "box": [
+              1191.605224609375,
+              2750.936767578125,
+              1615.09912109375,
+              2891.1513671875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7959702014923096,
+            "box": [
+              2258.599609375,
+              2762.546875,
+              2877.5849609375,
+              2969.412353515625
+            ]
+          },
+          {
+            "cls": "stop sign",
+            "conf": 0.7574861645698547,
+            "box": [
+              1511.510498046875,
+              1035.3416748046875,
+              2629.935302734375,
+              2082.094970703125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7428274750709534,
+            "box": [
+              1.5549302101135254,
+              2891.885986328125,
+              283.4996643066406,
+              3020.57177734375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7319266200065613,
+            "box": [
+              1561.1771240234375,
+              2737.862548828125,
+              1794.831298828125,
+              2859.2734375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6448214054107666,
+            "box": [
+              1050.8419189453125,
+              2733.986572265625,
+              1300.0205078125,
+              2844.984375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.6177027225494385,
+            "box": [
+              13.349247932434082,
+              2821.415771484375,
+              585.449951171875,
+              3020.937255859375
+            ]
+          }
+        ]
+      },
+      "f1_vs_phone": {
+        "phone": 1.0,
+        "raw_min": 1.0,
+        "my_isp": 1.0,
+        "my_isp, NLM instead of learned": 0.9333333333333333,
+        "my_isp, no denoising": 0.9333333333333333,
+        "my_isp, no sharpening": 1.0,
+        "my_isp, no tone curve": 1.0,
+        "my_isp, no color matrix": 1.0
+      }
+    },
+    {
+      "scene": "IMG_1761",
+      "iso": 500,
+      "exposure_s": 0.06666666666666667,
+      "extra_rot90": 1,
+      "detections": {
+        "phone": [
+          {
+            "cls": "car",
+            "conf": 0.9402173757553101,
+            "box": [
+              2608.377197265625,
+              1093.341796875,
+              4028.6044921875,
+              1756.459716796875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.9398155808448792,
+            "box": [
+              1091.324462890625,
+              1215.988525390625,
+              2537.142578125,
+              2156.7294921875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7977943420410156,
+            "box": [
+              554.9871826171875,
+              1194.1552734375,
+              722.52978515625,
+              1325.923095703125
+            ]
+          },
+          {
+            "cls": "truck",
+            "conf": 0.6727597117424011,
+            "box": [
+              815.6526489257812,
+              1161.286376953125,
+              1148.977294921875,
+              1407.7852783203125
+            ]
+          }
+        ],
+        "raw_min": [
+          {
+            "cls": "car",
+            "conf": 0.9388429522514343,
+            "box": [
+              1089.1009521484375,
+              1214.85107421875,
+              2536.143798828125,
+              2159.548095703125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.926499605178833,
+            "box": [
+              2606.78173828125,
+              1089.01123046875,
+              4026.677001953125,
+              1756.5660400390625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.8204476833343506,
+            "box": [
+              555.7593994140625,
+              1193.9898681640625,
+              721.85888671875,
+              1325.2374267578125
+            ]
+          },
+          {
+            "cls": "truck",
+            "conf": 0.701108455657959,
+            "box": [
+              815.9058227539062,
+              1162.3291015625,
+              1148.303466796875,
+              1407.05908203125
+            ]
+          }
+        ],
+        "my_isp": [
+          {
+            "cls": "car",
+            "conf": 0.9416175484657288,
+            "box": [
+              1090.248779296875,
+              1214.066162109375,
+              2536.447265625,
+              2160.1357421875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.9325363039970398,
+            "box": [
+              2607.664794921875,
+              1093.3277587890625,
+              4027.378173828125,
+              1753.0130615234375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.8107308745384216,
+            "box": [
+              555.392822265625,
+              1194.44482421875,
+              720.8157958984375,
+              1326.009521484375
+            ]
+          },
+          {
+            "cls": "truck",
+            "conf": 0.7250579595565796,
+            "box": [
+              815.947998046875,
+              1160.3887939453125,
+              1148.7191162109375,
+              1408.8421630859375
+            ]
+          }
+        ],
+        "my_isp, NLM instead of learned": [
+          {
+            "cls": "car",
+            "conf": 0.9458738565444946,
+            "box": [
+              1092.8984375,
+              1214.6531982421875,
+              2537.181640625,
+              2159.3564453125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.9281364679336548,
+            "box": [
+              2609.89794921875,
+              1093.1466064453125,
+              4027.406494140625,
+              1753.8165283203125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.8201394081115723,
+            "box": [
+              555.0257568359375,
+              1193.7252197265625,
+              721.32763671875,
+              1326.51025390625
+            ]
+          },
+          {
+            "cls": "truck",
+            "conf": 0.6164914965629578,
+            "box": [
+              816.124267578125,
+              1161.5286865234375,
+              1148.305908203125,
+              1408.4410400390625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.5066288113594055,
+            "box": [
+              815.3243408203125,
+              1162.788330078125,
+              1149.6805419921875,
+              1409.46875
+            ]
+          }
+        ],
+        "my_isp, no denoising": [
+          {
+            "cls": "car",
+            "conf": 0.9433459639549255,
+            "box": [
+              2609.06494140625,
+              1092.8084716796875,
+              4025.966064453125,
+              1754.919189453125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.9380951523780823,
+            "box": [
+              1088.533203125,
+              1213.9150390625,
+              2537.2431640625,
+              2161.952392578125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.8205211758613586,
+            "box": [
+              554.7614135742188,
+              1193.2979736328125,
+              719.8823852539062,
+              1326.73583984375
+            ]
+          },
+          {
+            "cls": "truck",
+            "conf": 0.6965011358261108,
+            "box": [
+              815.6392211914062,
+              1160.726318359375,
+              1147.282470703125,
+              1408.569580078125
+            ]
+          }
+        ],
+        "my_isp, no sharpening": [
+          {
+            "cls": "car",
+            "conf": 0.940065324306488,
+            "box": [
+              1090.3243408203125,
+              1213.5787353515625,
+              2536.51806640625,
+              2160.6279296875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.928105890750885,
+            "box": [
+              2607.610595703125,
+              1093.1158447265625,
+              4027.5634765625,
+              1754.6070556640625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.8145114779472351,
+            "box": [
+              555.4793701171875,
+              1194.4903564453125,
+              720.9232177734375,
+              1325.9039306640625
+            ]
+          },
+          {
+            "cls": "truck",
+            "conf": 0.7252415418624878,
+            "box": [
+              815.9345703125,
+              1161.0894775390625,
+              1148.35009765625,
+              1409.1961669921875
+            ]
+          }
+        ],
+        "my_isp, no tone curve": [
+          {
+            "cls": "car",
+            "conf": 0.9402819871902466,
+            "box": [
+              2606.212158203125,
+              1090.9608154296875,
+              4026.50341796875,
+              1753.716064453125
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.9389166235923767,
+            "box": [
+              1091.3690185546875,
+              1214.904541015625,
+              2534.937744140625,
+              2159.625732421875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.8082929253578186,
+            "box": [
+              555.5311889648438,
+              1194.479736328125,
+              721.8912353515625,
+              1326.3333740234375
+            ]
+          },
+          {
+            "cls": "truck",
+            "conf": 0.6864663362503052,
+            "box": [
+              815.2058715820312,
+              1160.294921875,
+              1149.89892578125,
+              1408.3636474609375
+            ]
+          }
+        ],
+        "my_isp, no color matrix": [
+          {
+            "cls": "car",
+            "conf": 0.9420955181121826,
+            "box": [
+              1092.530517578125,
+              1213.3621826171875,
+              2534.377685546875,
+              2159.470947265625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.9255051016807556,
+            "box": [
+              2608.6904296875,
+              1092.218994140625,
+              4027.5302734375,
+              1754.304443359375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.8192814588546753,
+            "box": [
+              555.7337036132812,
+              1194.69384765625,
+              720.7582397460938,
+              1325.6744384765625
+            ]
+          },
+          {
+            "cls": "truck",
+            "conf": 0.6641085743904114,
+            "box": [
+              815.866943359375,
+              1160.78955078125,
+              1149.88818359375,
+              1408.472900390625
+            ]
+          }
+        ]
+      },
+      "f1_vs_phone": {
+        "phone": 1.0,
+        "raw_min": 1.0,
+        "my_isp": 1.0,
+        "my_isp, NLM instead of learned": 0.8888888888888888,
+        "my_isp, no denoising": 1.0,
+        "my_isp, no sharpening": 1.0,
+        "my_isp, no tone curve": 1.0,
+        "my_isp, no color matrix": 1.0
+      }
+    },
+    {
+      "scene": "IMG_1762",
+      "iso": 5000,
+      "exposure_s": 0.125,
+      "extra_rot90": 0,
+      "detections": {
+        "phone": [
+          {
+            "cls": "car",
+            "conf": 0.8765199780464172,
+            "box": [
+              904.4539184570312,
+              990.23046875,
+              1902.775634765625,
+              1535.61279296875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7988138794898987,
+            "box": [
+              374.4736633300781,
+              959.0154418945312,
+              683.8366088867188,
+              1263.052001953125
+            ]
+          }
+        ],
+        "raw_min": [
+          {
+            "cls": "car",
+            "conf": 0.8626559376716614,
+            "box": [
+              903.3800659179688,
+              994.1965942382812,
+              1902.3170166015625,
+              1512.6688232421875
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7813171148300171,
+            "box": [
+              378.74871826171875,
+              962.7031860351562,
+              682.2997436523438,
+              1263.6614990234375
+            ]
+          }
+        ],
+        "my_isp": [
+          {
+            "cls": "car",
+            "conf": 0.8779041171073914,
+            "box": [
+              902.1986083984375,
+              988.7275390625,
+              1903.9271240234375,
+              1520.881103515625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7339071035385132,
+            "box": [
+              375.2686462402344,
+              960.032470703125,
+              684.1077880859375,
+              1266.7353515625
+            ]
+          }
+        ],
+        "my_isp, NLM instead of learned": [
+          {
+            "cls": "car",
+            "conf": 0.8766983151435852,
+            "box": [
+              901.8662719726562,
+              984.4286499023438,
+              1904.3660888671875,
+              1529.5482177734375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.751751720905304,
+            "box": [
+              374.5823669433594,
+              958.4111938476562,
+              684.3031005859375,
+              1263.556884765625
+            ]
+          }
+        ],
+        "my_isp, no denoising": [
+          {
+            "cls": "car",
+            "conf": 0.8544361591339111,
+            "box": [
+              901.9713134765625,
+              989.5479125976562,
+              1903.5616455078125,
+              1523.7320556640625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7446966171264648,
+            "box": [
+              375.62384033203125,
+              958.9942016601562,
+              683.88818359375,
+              1267.6282958984375
+            ]
+          }
+        ],
+        "my_isp, no sharpening": [
+          {
+            "cls": "car",
+            "conf": 0.8788931369781494,
+            "box": [
+              902.1254272460938,
+              987.2603759765625,
+              1903.918212890625,
+              1522.9779052734375
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7648571133613586,
+            "box": [
+              373.5272521972656,
+              960.521728515625,
+              684.5220947265625,
+              1265.78662109375
+            ]
+          }
+        ],
+        "my_isp, no tone curve": [
+          {
+            "cls": "car",
+            "conf": 0.8411500453948975,
+            "box": [
+              904.4927368164062,
+              994.3677978515625,
+              1902.30224609375,
+              1512.941650390625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7558091878890991,
+            "box": [
+              379.3482666015625,
+              962.8755493164062,
+              683.1011962890625,
+              1265.181640625
+            ]
+          }
+        ],
+        "my_isp, no color matrix": [
+          {
+            "cls": "car",
+            "conf": 0.8737064599990845,
+            "box": [
+              902.6553344726562,
+              987.4717407226562,
+              1901.9681396484375,
+              1515.56640625
+            ]
+          },
+          {
+            "cls": "car",
+            "conf": 0.7546641230583191,
+            "box": [
+              376.372314453125,
+              959.889892578125,
+              683.6051635742188,
+              1265.26953125
+            ]
+          }
+        ]
+      },
+      "f1_vs_phone": {
+        "phone": 1.0,
+        "raw_min": 1.0,
+        "my_isp": 1.0,
+        "my_isp, NLM instead of learned": 1.0,
+        "my_isp, no denoising": 1.0,
+        "my_isp, no sharpening": 1.0,
+        "my_isp, no tone curve": 1.0,
+        "my_isp, no color matrix": 1.0
+      }
+    },
+    {
+      "scene": "IMG_1876",
+      "iso": 160,
+      "exposure_s": 0.016666666666666666,
+      "extra_rot90": 0,
+      "detections": {
+        "phone": [
+          {
+            "cls": "microwave",
+            "conf": 0.9483598470687866,
+            "box": [
+              82.97701263427734,
+              782.3207397460938,
+              2026.7186279296875,
+              2062.18408203125
+            ]
+          },
+          {
+            "cls": "chair",
+            "conf": 0.9133632779121399,
+            "box": [
+              2131.674072265625,
+              458.940673828125,
+              2581.646484375,
+              1209.69091796875
+            ]
+          },
+          {
+            "cls": "banana",
+            "conf": 0.8720463514328003,
+            "box": [
+              1625.2633056640625,
+              1534.2681884765625,
+              2035.4925537109375,
+              2157.809326171875
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.8125189542770386,
+            "box": [
+              3266.51708984375,
+              1036.642333984375,
+              3747.145751953125,
+              1231.708740234375
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.5963470935821533,
+            "box": [
+              3223.04296875,
+              1154.2451171875,
+              3711.7763671875,
+              1324.4105224609375
+            ]
+          },
+          {
+            "cls": "couch",
+            "conf": 0.5432480573654175,
+            "box": [
+              2980.970458984375,
+              706.230224609375,
+              4027.02099609375,
+              1306.8494873046875
+            ]
+          }
+        ],
+        "raw_min": [
+          {
+            "cls": "microwave",
+            "conf": 0.9532797336578369,
+            "box": [
+              82.6080551147461,
+              773.5717163085938,
+              2029.0980224609375,
+              2062.39404296875
+            ]
+          },
+          {
+            "cls": "chair",
+            "conf": 0.9108229875564575,
+            "box": [
+              2134.702880859375,
+              459.73236083984375,
+              2578.481201171875,
+              1209.2642822265625
+            ]
+          },
+          {
+            "cls": "banana",
+            "conf": 0.8616491556167603,
+            "box": [
+              1625.046875,
+              1535.1947021484375,
+              2034.04052734375,
+              2157.244384765625
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.8441778421401978,
+            "box": [
+              3268.319580078125,
+              1040.8634033203125,
+              3751.37255859375,
+              1230.12109375
+            ]
+          },
+          {
+            "cls": "couch",
+            "conf": 0.6466290950775146,
+            "box": [
+              2982.261474609375,
+              706.5820922851562,
+              4026.988525390625,
+              1308.0262451171875
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.5928577184677124,
+            "box": [
+              3222.4150390625,
+              1156.5513916015625,
+              3712.803466796875,
+              1320.40185546875
+            ]
+          }
+        ],
+        "my_isp": [
+          {
+            "cls": "microwave",
+            "conf": 0.953781008720398,
+            "box": [
+              83.34269714355469,
+              770.376953125,
+              2027.7503662109375,
+              2057.583984375
+            ]
+          },
+          {
+            "cls": "chair",
+            "conf": 0.9146963357925415,
+            "box": [
+              2131.13427734375,
+              459.2522277832031,
+              2576.735107421875,
+              1208.8660888671875
+            ]
+          },
+          {
+            "cls": "banana",
+            "conf": 0.8648951649665833,
+            "box": [
+              1626.4774169921875,
+              1536.77685546875,
+              2034.6719970703125,
+              2159.60107421875
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.8184443712234497,
+            "box": [
+              3268.616943359375,
+              1036.49365234375,
+              3745.6728515625,
+              1230.38525390625
+            ]
+          },
+          {
+            "cls": "sink",
+            "conf": 0.7934368848800659,
+            "box": [
+              2821.249755859375,
+              1972.01171875,
+              3968.4072265625,
+              2736.81494140625
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.6005336046218872,
+            "box": [
+              3222.19140625,
+              1148.899169921875,
+              3711.982421875,
+              1325.7425537109375
+            ]
+          },
+          {
+            "cls": "couch",
+            "conf": 0.5734395384788513,
+            "box": [
+              2981.96630859375,
+              705.2120361328125,
+              4026.727783203125,
+              1308.860595703125
+            ]
+          }
+        ],
+        "my_isp, NLM instead of learned": [
+          {
+            "cls": "microwave",
+            "conf": 0.9646995663642883,
+            "box": [
+              84.03007507324219,
+              782.6175537109375,
+              2022.8680419921875,
+              2062.085693359375
+            ]
+          },
+          {
+            "cls": "chair",
+            "conf": 0.9177546501159668,
+            "box": [
+              2132.40966796875,
+              459.9496765136719,
+              2572.408447265625,
+              1206.0069580078125
+            ]
+          },
+          {
+            "cls": "banana",
+            "conf": 0.9056665897369385,
+            "box": [
+              1626.98388671875,
+              1537.492431640625,
+              2035.56591796875,
+              2155.29150390625
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.8248193860054016,
+            "box": [
+              3268.705322265625,
+              1036.8043212890625,
+              3746.200927734375,
+              1231.069091796875
+            ]
+          },
+          {
+            "cls": "sink",
+            "conf": 0.6204356551170349,
+            "box": [
+              2822.602783203125,
+              1970.98974609375,
+              3968.017578125,
+              2735.428955078125
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.6172317266464233,
+            "box": [
+              3222.752197265625,
+              1152.080322265625,
+              3710.519287109375,
+              1320.4005126953125
+            ]
+          },
+          {
+            "cls": "couch",
+            "conf": 0.5906392335891724,
+            "box": [
+              2982.464599609375,
+              705.2883911132812,
+              4026.8154296875,
+              1308.992919921875
+            ]
+          }
+        ],
+        "my_isp, no denoising": [
+          {
+            "cls": "microwave",
+            "conf": 0.9403923153877258,
+            "box": [
+              82.6451416015625,
+              775.0634765625,
+              2027.79248046875,
+              2062.21484375
+            ]
+          },
+          {
+            "cls": "chair",
+            "conf": 0.9144905209541321,
+            "box": [
+              2132.323974609375,
+              457.2737121582031,
+              2577.717041015625,
+              1209.240966796875
+            ]
+          },
+          {
+            "cls": "banana",
+            "conf": 0.8515516519546509,
+            "box": [
+              1625.95703125,
+              1536.4940185546875,
+              2036.4752197265625,
+              2158.93115234375
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.79184889793396,
+            "box": [
+              3266.435546875,
+              1036.495849609375,
+              3746.973388671875,
+              1231.166259765625
+            ]
+          },
+          {
+            "cls": "sink",
+            "conf": 0.7447476983070374,
+            "box": [
+              2821.566162109375,
+              1972.78857421875,
+              3967.315185546875,
+              2737.244384765625
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.6217837929725647,
+            "box": [
+              3222.867919921875,
+              1144.5703125,
+              3715.053955078125,
+              1332.1650390625
+            ]
+          },
+          {
+            "cls": "couch",
+            "conf": 0.5075992345809937,
+            "box": [
+              2979.15185546875,
+              706.4033813476562,
+              4026.565673828125,
+              1312.8131103515625
+            ]
+          }
+        ],
+        "my_isp, no sharpening": [
+          {
+            "cls": "microwave",
+            "conf": 0.9535083770751953,
+            "box": [
+              83.35691833496094,
+              769.68603515625,
+              2028.1937255859375,
+              2057.91455078125
+            ]
+          },
+          {
+            "cls": "chair",
+            "conf": 0.9150286912918091,
+            "box": [
+              2131.566650390625,
+              459.69268798828125,
+              2576.25634765625,
+              1208.523193359375
+            ]
+          },
+          {
+            "cls": "banana",
+            "conf": 0.8623448610305786,
+            "box": [
+              1626.4322509765625,
+              1537.10791015625,
+              2034.4508056640625,
+              2159.876708984375
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.8207488656044006,
+            "box": [
+              3268.534423828125,
+              1036.5499267578125,
+              3746.02294921875,
+              1230.6212158203125
+            ]
+          },
+          {
+            "cls": "sink",
+            "conf": 0.7611640691757202,
+            "box": [
+              2821.293212890625,
+              1971.7471923828125,
+              3968.55517578125,
+              2737.17822265625
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.5923601388931274,
+            "box": [
+              3222.14453125,
+              1148.99560546875,
+              3711.799560546875,
+              1322.968505859375
+            ]
+          },
+          {
+            "cls": "couch",
+            "conf": 0.5846135020256042,
+            "box": [
+              2982.21923828125,
+              705.2632446289062,
+              4026.74560546875,
+              1309.4697265625
+            ]
+          }
+        ],
+        "my_isp, no tone curve": [
+          {
+            "cls": "microwave",
+            "conf": 0.9550442099571228,
+            "box": [
+              83.20761108398438,
+              770.7752075195312,
+              2027.49072265625,
+              2059.094482421875
+            ]
+          },
+          {
+            "cls": "chair",
+            "conf": 0.905690610408783,
+            "box": [
+              2134.406494140625,
+              461.475830078125,
+              2578.492431640625,
+              1209.6322021484375
+            ]
+          },
+          {
+            "cls": "banana",
+            "conf": 0.8671936392784119,
+            "box": [
+              1625.61376953125,
+              1535.783447265625,
+              2034.02587890625,
+              2157.532958984375
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.8365086317062378,
+            "box": [
+              3270.39208984375,
+              1040.3031005859375,
+              3751.039306640625,
+              1227.890869140625
+            ]
+          },
+          {
+            "cls": "couch",
+            "conf": 0.632095217704773,
+            "box": [
+              2982.29638671875,
+              706.0279541015625,
+              4026.87890625,
+              1308.91357421875
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.609353244304657,
+            "box": [
+              3223.169921875,
+              1153.884765625,
+              3712.588134765625,
+              1317.3031005859375
+            ]
+          },
+          {
+            "cls": "sink",
+            "conf": 0.6078266501426697,
+            "box": [
+              2820.1884765625,
+              1970.077880859375,
+              3966.88671875,
+              2734.052490234375
+            ]
+          }
+        ],
+        "my_isp, no color matrix": [
+          {
+            "cls": "microwave",
+            "conf": 0.9600508809089661,
+            "box": [
+              83.35710906982422,
+              775.4400634765625,
+              2026.7532958984375,
+              2058.20458984375
+            ]
+          },
+          {
+            "cls": "chair",
+            "conf": 0.9162095189094543,
+            "box": [
+              2130.913818359375,
+              458.65594482421875,
+              2575.222412109375,
+              1209.208740234375
+            ]
+          },
+          {
+            "cls": "banana",
+            "conf": 0.8897568583488464,
+            "box": [
+              1625.939697265625,
+              1536.270263671875,
+              2034.258056640625,
+              2159.05859375
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.8053306937217712,
+            "box": [
+              3267.613037109375,
+              1037.0157470703125,
+              3746.073486328125,
+              1231.110595703125
+            ]
+          },
+          {
+            "cls": "sink",
+            "conf": 0.7753565907478333,
+            "box": [
+              2819.72119140625,
+              1971.7548828125,
+              3968.145751953125,
+              2737.42578125
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.5841817259788513,
+            "box": [
+              3220.74365234375,
+              1154.03125,
+              3712.012939453125,
+              1330.0982666015625
+            ]
+          },
+          {
+            "cls": "couch",
+            "conf": 0.568221390247345,
+            "box": [
+              2981.643310546875,
+              705.3475952148438,
+              4026.8193359375,
+              1307.7098388671875
+            ]
+          }
+        ]
+      },
+      "f1_vs_phone": {
+        "phone": 1.0,
+        "raw_min": 1.0,
+        "my_isp": 0.9230769230769231,
+        "my_isp, NLM instead of learned": 0.9230769230769231,
+        "my_isp, no denoising": 0.9230769230769231,
+        "my_isp, no sharpening": 0.9230769230769231,
+        "my_isp, no tone curve": 0.9230769230769231,
+        "my_isp, no color matrix": 0.9230769230769231
+      }
+    },
+    {
+      "scene": "IMG_1877",
+      "iso": 320,
+      "exposure_s": 0.016666666666666666,
+      "extra_rot90": 0,
+      "detections": {
+        "phone": [
+          {
+            "cls": "mouse",
+            "conf": 0.9555544257164001,
+            "box": [
+              2643.580322265625,
+              1889.8944091796875,
+              3129.746337890625,
+              2581.34375
+            ]
+          },
+          {
+            "cls": "keyboard",
+            "conf": 0.9531354308128357,
+            "box": [
+              1099.5003662109375,
+              697.97412109375,
+              3541.7685546875,
+              1471.573486328125
+            ]
+          },
+          {
+            "cls": "cell phone",
+            "conf": 0.9298542737960815,
+            "box": [
+              588.338623046875,
+              744.704833984375,
+              1056.1282958984375,
+              1656.9013671875
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.8190925121307373,
+            "box": [
+              706.4077758789062,
+              1638.7581787109375,
+              2373.451904296875,
+              2969.37158203125
+            ]
+          },
+          {
+            "cls": "tv",
+            "conf": 0.7023227214813232,
+            "box": [
+              6.696963310241699,
+              3.185911178588867,
+              3461.307373046875,
+              635.0045166015625
+            ]
+          }
+        ],
+        "raw_min": [
+          {
+            "cls": "mouse",
+            "conf": 0.967639148235321,
+            "box": [
+              2644.744873046875,
+              1886.6890869140625,
+              3133.76025390625,
+              2580.98388671875
+            ]
+          },
+          {
+            "cls": "keyboard",
+            "conf": 0.9441923499107361,
+            "box": [
+              1108.70263671875,
+              695.7777099609375,
+              3542.209716796875,
+              1474.101806640625
+            ]
+          },
+          {
+            "cls": "cell phone",
+            "conf": 0.8372507691383362,
+            "box": [
+              590.6953735351562,
+              745.4472045898438,
+              1054.0146484375,
+              1656.0040283203125
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.7342649102210999,
+            "box": [
+              707.3772583007812,
+              1635.2724609375,
+              2369.89404296875,
+              2975.985595703125
+            ]
+          }
+        ],
+        "my_isp": [
+          {
+            "cls": "mouse",
+            "conf": 0.9552234411239624,
+            "box": [
+              2643.517333984375,
+              1886.2716064453125,
+              3129.870849609375,
+              2580.537109375
+            ]
+          },
+          {
+            "cls": "keyboard",
+            "conf": 0.9431489109992981,
+            "box": [
+              1109.2373046875,
+              705.8788452148438,
+              3540.892333984375,
+              1472.9439697265625
+            ]
+          },
+          {
+            "cls": "cell phone",
+            "conf": 0.8620302081108093,
+            "box": [
+              589.3856201171875,
+              745.8670043945312,
+              1054.5052490234375,
+              1656.0411376953125
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.7725918292999268,
+            "box": [
+              706.921875,
+              1635.8250732421875,
+              2370.252685546875,
+              2972.868896484375
+            ]
+          },
+          {
+            "cls": "tv",
+            "conf": 0.6584400534629822,
+            "box": [
+              3.2748823165893555,
+              2.9050118923187256,
+              3472.935546875,
+              625.6204223632812
+            ]
+          }
+        ],
+        "my_isp, NLM instead of learned": [
+          {
+            "cls": "keyboard",
+            "conf": 0.948752760887146,
+            "box": [
+              1110.298095703125,
+              702.3680419921875,
+              3541.370361328125,
+              1472.20458984375
+            ]
+          },
+          {
+            "cls": "mouse",
+            "conf": 0.9229029417037964,
+            "box": [
+              2643.943115234375,
+              1884.7509765625,
+              3129.371337890625,
+              2579.960693359375
+            ]
+          },
+          {
+            "cls": "cell phone",
+            "conf": 0.8719012141227722,
+            "box": [
+              589.2349853515625,
+              745.0692749023438,
+              1055.136474609375,
+              1654.6556396484375
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.8563690781593323,
+            "box": [
+              709.4317016601562,
+              1635.056884765625,
+              2369.2412109375,
+              2958.3232421875
+            ]
+          },
+          {
+            "cls": "tv",
+            "conf": 0.6705263257026672,
+            "box": [
+              3.480499267578125,
+              2.978839159011841,
+              3473.296875,
+              634.84521484375
+            ]
+          },
+          {
+            "cls": "remote",
+            "conf": 0.5121555328369141,
+            "box": [
+              590.267333984375,
+              745.0662231445312,
+              1055.37939453125,
+              1655.3341064453125
+            ]
+          }
+        ],
+        "my_isp, no denoising": [
+          {
+            "cls": "mouse",
+            "conf": 0.9426509141921997,
+            "box": [
+              2644.029541015625,
+              1883.64794921875,
+              3129.41015625,
+              2580.47802734375
+            ]
+          },
+          {
+            "cls": "keyboard",
+            "conf": 0.939261257648468,
+            "box": [
+              1114.8389892578125,
+              707.3477783203125,
+              3541.563720703125,
+              1474.28515625
+            ]
+          },
+          {
+            "cls": "remote",
+            "conf": 0.712486982345581,
+            "box": [
+              589.4384155273438,
+              745.802490234375,
+              1055.7646484375,
+              1656.8817138671875
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.7064267992973328,
+            "box": [
+              707.3887939453125,
+              1634.6568603515625,
+              2368.770751953125,
+              2979.487548828125
+            ]
+          },
+          {
+            "cls": "cell phone",
+            "conf": 0.598694920539856,
+            "box": [
+              589.2175903320312,
+              747.1124267578125,
+              1055.69091796875,
+              1658.309814453125
+            ]
+          }
+        ],
+        "my_isp, no sharpening": [
+          {
+            "cls": "mouse",
+            "conf": 0.9646780490875244,
+            "box": [
+              2643.06787109375,
+              1886.641357421875,
+              3130.777587890625,
+              2580.78173828125
+            ]
+          },
+          {
+            "cls": "keyboard",
+            "conf": 0.9421728849411011,
+            "box": [
+              1107.9498291015625,
+              704.4581909179688,
+              3540.969482421875,
+              1472.986572265625
+            ]
+          },
+          {
+            "cls": "cell phone",
+            "conf": 0.8665475249290466,
+            "box": [
+              589.475341796875,
+              745.9281005859375,
+              1054.556640625,
+              1655.9490966796875
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.7649958729743958,
+            "box": [
+              706.826904296875,
+              1636.2412109375,
+              2371.123046875,
+              2972.253173828125
+            ]
+          },
+          {
+            "cls": "tv",
+            "conf": 0.68071049451828,
+            "box": [
+              3.1780309677124023,
+              2.918989658355713,
+              3473.602783203125,
+              626.166259765625
+            ]
+          }
+        ],
+        "my_isp, no tone curve": [
+          {
+            "cls": "mouse",
+            "conf": 0.9655715823173523,
+            "box": [
+              2643.7490234375,
+              1886.2392578125,
+              3130.505126953125,
+              2580.647705078125
+            ]
+          },
+          {
+            "cls": "keyboard",
+            "conf": 0.9464607238769531,
+            "box": [
+              1106.252685546875,
+              697.2525634765625,
+              3541.36376953125,
+              1473.0772705078125
+            ]
+          },
+          {
+            "cls": "cell phone",
+            "conf": 0.8621511459350586,
+            "box": [
+              589.310302734375,
+              745.5450439453125,
+              1054.612060546875,
+              1655.853271484375
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.7877504229545593,
+            "box": [
+              706.6043701171875,
+              1635.36083984375,
+              2370.843994140625,
+              2972.7529296875
+            ]
+          },
+          {
+            "cls": "tv",
+            "conf": 0.6629202961921692,
+            "box": [
+              5.866040229797363,
+              3.0787487030029297,
+              3473.03857421875,
+              631.680419921875
+            ]
+          }
+        ],
+        "my_isp, no color matrix": [
+          {
+            "cls": "mouse",
+            "conf": 0.9657704830169678,
+            "box": [
+              2644.19482421875,
+              1888.1861572265625,
+              3130.627685546875,
+              2580.65087890625
+            ]
+          },
+          {
+            "cls": "keyboard",
+            "conf": 0.9398524761199951,
+            "box": [
+              1116.24560546875,
+              711.796142578125,
+              3541.2958984375,
+              1472.909423828125
+            ]
+          },
+          {
+            "cls": "cell phone",
+            "conf": 0.878511905670166,
+            "box": [
+              590.39697265625,
+              745.4556884765625,
+              1052.8233642578125,
+              1655.4345703125
+            ]
+          },
+          {
+            "cls": "book",
+            "conf": 0.8107928037643433,
+            "box": [
+              707.9445190429688,
+              1636.0682373046875,
+              2369.68505859375,
+              2970.2685546875
+            ]
+          },
+          {
+            "cls": "mouse",
+            "conf": 0.545196533203125,
+            "box": [
+              3933.184814453125,
+              1810.543212890625,
+              4028.451171875,
+              3009.904052734375
+            ]
+          },
+          {
+            "cls": "tv",
+            "conf": 0.516746461391449,
+            "box": [
+              6.298796653747559,
+              3.2082467079162598,
+              3472.980224609375,
+              625.9757690429688
+            ]
+          }
+        ]
+      },
+      "f1_vs_phone": {
+        "phone": 1.0,
+        "raw_min": 0.8888888888888888,
+        "my_isp": 1.0,
+        "my_isp, NLM instead of learned": 0.9090909090909091,
+        "my_isp, no denoising": 0.8,
+        "my_isp, no sharpening": 1.0,
+        "my_isp, no tone curve": 1.0,
+        "my_isp, no color matrix": 0.9090909090909091
+      }
+    },
+    {
+      "scene": "IMG_1878",
+      "iso": 12500,
+      "exposure_s": 0.016666666666666666,
+      "extra_rot90": 0,
+      "detections": {
+        "phone": [
+          {
+            "cls": "couch",
+            "conf": 0.9582977890968323,
+            "box": [
+              717.2991333007812,
+              1360.8812255859375,
+              3939.24462890625,
+              2976.626708984375
+            ]
+          },
+          {
+            "cls": "potted plant",
+            "conf": 0.7448956370353699,
+            "box": [
+              695.1593017578125,
+              1473.350341796875,
+              983.701171875,
+              1748.940185546875
+            ]
+          },
+          {
+            "cls": "couch",
+            "conf": 0.5243789553642273,
+            "box": [
+              1.3476077318191528,
+              1687.1873779296875,
+              295.27911376953125,
+              2915.69189453125
+            ]
+          }
+        ],
+        "raw_min": [
+          {
+            "cls": "couch",
+            "conf": 0.9476430416107178,
+            "box": [
+              717.9175415039062,
+              1364.072998046875,
+              3940.18896484375,
+              2947.896728515625
+            ]
+          },
+          {
+            "cls": "potted plant",
+            "conf": 0.7691100835800171,
+            "box": [
+              702.792236328125,
+              1470.6810302734375,
+              987.4959716796875,
+              1752.466796875
+            ]
+          }
+        ],
+        "my_isp": [
+          {
+            "cls": "couch",
+            "conf": 0.954140841960907,
+            "box": [
+              717.4552001953125,
+              1360.7362060546875,
+              3942.64404296875,
+              2959.4365234375
+            ]
+          },
+          {
+            "cls": "potted plant",
+            "conf": 0.7743228673934937,
+            "box": [
+              699.4666137695312,
+              1473.56298828125,
+              986.7042846679688,
+              1751.16650390625
+            ]
+          },
+          {
+            "cls": "couch",
+            "conf": 0.6114792227745056,
+            "box": [
+              1.876470923423767,
+              1536.3885498046875,
+              388.4688415527344,
+              2905.682861328125
+            ]
+          }
+        ],
+        "my_isp, NLM instead of learned": [
+          {
+            "cls": "couch",
+            "conf": 0.9602713584899902,
+            "box": [
+              717.9456176757812,
+              1363.9117431640625,
+              3946.17431640625,
+              2969.4814453125
+            ]
+          },
+          {
+            "cls": "potted plant",
+            "conf": 0.7369189858436584,
+            "box": [
+              677.6778564453125,
+              1470.9493408203125,
+              985.8927612304688,
+              1753.1767578125
+            ]
+          }
+        ],
+        "my_isp, no denoising": [
+          {
+            "cls": "couch",
+            "conf": 0.9334514737129211,
+            "box": [
+              722.372314453125,
+              1363.0535888671875,
+              3950.0556640625,
+              2948.5693359375
+            ]
+          },
+          {
+            "cls": "potted plant",
+            "conf": 0.668151319026947,
+            "box": [
+              703.405029296875,
+              1471.81591796875,
+              982.1704711914062,
+              1748.8065185546875
+            ]
+          }
+        ],
+        "my_isp, no sharpening": [
+          {
+            "cls": "couch",
+            "conf": 0.955712080001831,
+            "box": [
+              717.4478759765625,
+              1360.4239501953125,
+              3943.439453125,
+              2957.918701171875
+            ]
+          },
+          {
+            "cls": "potted plant",
+            "conf": 0.7920924425125122,
+            "box": [
+              699.427490234375,
+              1473.5633544921875,
+              986.3974609375,
+              1751.2606201171875
+            ]
+          },
+          {
+            "cls": "couch",
+            "conf": 0.6438145041465759,
+            "box": [
+              1.9392849206924438,
+              1538.059326171875,
+              389.1890869140625,
+              2908.166259765625
+            ]
+          }
+        ],
+        "my_isp, no tone curve": [
+          {
+            "cls": "couch",
+            "conf": 0.9527021050453186,
+            "box": [
+              717.2676391601562,
+              1361.1396484375,
+              3941.991455078125,
+              2959.80908203125
+            ]
+          },
+          {
+            "cls": "potted plant",
+            "conf": 0.7747184038162231,
+            "box": [
+              699.71533203125,
+              1472.8211669921875,
+              986.48681640625,
+              1751.4786376953125
+            ]
+          },
+          {
+            "cls": "couch",
+            "conf": 0.5629622340202332,
+            "box": [
+              2.0251829624176025,
+              1537.1390380859375,
+              385.7187805175781,
+              2909.03857421875
+            ]
+          }
+        ],
+        "my_isp, no color matrix": [
+          {
+            "cls": "couch",
+            "conf": 0.9561367034912109,
+            "box": [
+              716.2733764648438,
+              1361.1810302734375,
+              3946.058349609375,
+              2962.832763671875
+            ]
+          },
+          {
+            "cls": "potted plant",
+            "conf": 0.7576294541358948,
+            "box": [
+              701.91162109375,
+              1472.57177734375,
+              984.7769165039062,
+              1750.2413330078125
+            ]
+          },
+          {
+            "cls": "couch",
+            "conf": 0.6819057464599609,
+            "box": [
+              1.6704216003417969,
+              1533.888916015625,
+              390.4233703613281,
+              2903.697021484375
+            ]
+          }
+        ]
+      },
+      "f1_vs_phone": {
+        "phone": 1.0,
+        "raw_min": 0.8,
+        "my_isp": 1.0,
+        "my_isp, NLM instead of learned": 0.8,
+        "my_isp, no denoising": 0.8,
+        "my_isp, no sharpening": 1.0,
+        "my_isp, no tone curve": 1.0,
+        "my_isp, no color matrix": 1.0
+      }
+    },
+    {
+      "scene": "IMG_1880",
+      "iso": 200,
+      "exposure_s": 0.004310344827586207,
+      "extra_rot90": 0,
+      "detections": {
+        "phone": [
+          {
+            "cls": "person",
+            "conf": 0.9654932618141174,
+            "box": [
+              133.99070739746094,
+              206.44863891601562,
+              2551.519287109375,
+              3944.122802734375
+            ]
+          }
+        ],
+        "raw_min": [
+          {
+            "cls": "person",
+            "conf": 0.9652761816978455,
+            "box": [
+              134.33135986328125,
+              208.96678161621094,
+              2552.063232421875,
+              3945.9384765625
+            ]
+          }
+        ],
+        "my_isp": [
+          {
+            "cls": "person",
+            "conf": 0.9643584489822388,
+            "box": [
+              135.04473876953125,
+              208.71043395996094,
+              2547.749755859375,
+              3945.870849609375
+            ]
+          }
+        ],
+        "my_isp, NLM instead of learned": [
+          {
+            "cls": "person",
+            "conf": 0.9671192765235901,
+            "box": [
+              133.6869354248047,
+              216.1668243408203,
+              2547.10205078125,
+              3944.5625
+            ]
+          }
+        ],
+        "my_isp, no denoising": [
+          {
+            "cls": "person",
+            "conf": 0.9633570909500122,
+            "box": [
+              133.67886352539062,
+              205.6623077392578,
+              2546.935302734375,
+              3940.234619140625
+            ]
+          }
+        ],
+        "my_isp, no sharpening": [
+          {
+            "cls": "person",
+            "conf": 0.9640059471130371,
+            "box": [
+              135.19403076171875,
+              212.24972534179688,
+              2548.385009765625,
+              3944.0712890625
+            ]
+          }
+        ],
+        "my_isp, no tone curve": [
+          {
+            "cls": "person",
+            "conf": 0.9677910804748535,
+            "box": [
+              134.54539489746094,
+              208.94064331054688,
+              2548.16943359375,
+              3945.076416015625
+            ]
+          }
+        ],
+        "my_isp, no color matrix": [
+          {
+            "cls": "person",
+            "conf": 0.9649076461791992,
+            "box": [
+              135.24571228027344,
+              208.22732543945312,
+              2547.393310546875,
+              3945.8193359375
+            ]
+          }
+        ]
+      },
+      "f1_vs_phone": {
+        "phone": 1.0,
+        "raw_min": 1.0,
+        "my_isp": 1.0,
+        "my_isp, NLM instead of learned": 1.0,
+        "my_isp, no denoising": 1.0,
+        "my_isp, no sharpening": 1.0,
+        "my_isp, no tone curve": 1.0,
+        "my_isp, no color matrix": 1.0
+      }
+    }
+  ],
+  "latency_history": {
+    "source": "transcribed from Jon's terminal output of every p2_partC.py latency run, 2026-11-30",
+    "cpu_full_frame_ms_runs": [
+      [
+        718.2,
+        13.1,
+        "onnxruntime 1.31.1"
+      ],
+      [
+        732.4,
+        16.9,
+        "onnxruntime 1.31.1"
+      ],
+      [
+        3332.5,
+        384.4,
+        "directml 1.24.4, busy"
+      ],
+      [
+        724.5,
+        11.6,
+        "directml 1.24.4"
+      ],
+      [
+        726.6,
+        17.2,
+        "directml 1.24.4"
+      ],
+      [
+        750.6,
+        9.4,
+        "directml 1.24.4"
+      ],
+      [
+        868.8,
+        276.5,
+        "directml 1.24.4, busy"
+      ],
+      [
+        716.8,
+        8.7,
+        "directml 1.24.4"
+      ]
+    ],
+    "gpu_ms_runs": [
+      35.9,
+      34.2,
+      35.3,
+      36.6,
+      35.4,
+      34.5
+    ],
+    "full_pipeline_s_runs": [
+      4.5,
+      4.4,
+      4.5,
+      4.4,
+      4.4,
+      5.3,
+      4.5,
+      4.4
+    ],
+    "text": "I timed the CPU path in eight separate runs, two with the course's onnxruntime 1.31.1 and six with the DirectML build. The six whose ten timings had a spread under 20 ms gave 717\u2013751 ms; two run while other programs were busy gave 869 \u00b1 277 ms and 3333 \u00b1 384 ms and are not used. The GPU gave 34.2\u201336.6 ms in all six of its runs, and the full pipeline 4.4\u20134.5 s in every run but one (5.3 s). Table IV shows the latest run."
+  },
+  "quantization": {
+    "method": "onnxruntime quantize_static, QDQ, per-channel INT8 weights, INT8 activations (asymmetric), MinMax calibration on 18 real 256 x 256 crops (6 per ISO) from the training strips",
+    "onnxruntime": "1.31.1",
+    "hardware": "AMD Ryzen 7 5800X 8-Core Processor, 16 logical cores, Windows",
+    "files": {
+      "int8_full": {
+        "file": "denoiser_int8_full.onnx",
+        "bytes": 71308,
+        "excluded_nodes": [],
+        "input_scale": 0.00409969175234437
+      },
+      "int8_inner": {
+        "file": "denoiser_int8_inner.onnx",
+        "bytes": 80493,
+        "excluded_nodes": [
+          "node_conv2d",
+          "node_conv2d_6",
+          "node_sub_40"
+        ],
+        "input_scale": null
+      },
+      "float": {
+        "file": "denoiser.onnx",
+        "bytes": 220614
+      }
+    },
+    "quality": [
+      {
+        "iso": 50,
+        "model": "float",
+        "psnr_db": [
+          49.38844196571093,
+          0.5140875634734074
+        ],
+        "minus_float_db": [
+          0.0,
+          0.0
+        ],
+        "max_abs_diff_vs_float": 0.0,
+        "ssim": [
+          0.9905352647132626,
+          0.003452703514678909
+        ],
+        "lpips": [
+          0.01484283444005996,
+          0.0048340073813249
+        ]
+      },
+      {
+        "iso": 50,
+        "model": "int8_full",
+        "psnr_db": [
+          48.99117028767993,
+          0.4233202048229001
+        ],
+        "minus_float_db": [
+          -0.3972716780310037,
+          0.11062521235006195
+        ],
+        "max_abs_diff_vs_float": 0.008685201406478882,
+        "ssim": [
+          0.9894579028471153,
+          0.0028549311146095226
+        ],
+        "lpips": [
+          0.026681738905608654,
+          0.013007715419880345
+        ]
+      },
+      {
+        "iso": 50,
+        "model": "int8_inner",
+        "psnr_db": [
+          49.19100455178281,
+          0.4850267294973967
+        ],
+        "minus_float_db": [
+          -0.19743741392812098,
+          0.031508729755433444
+        ],
+        "max_abs_diff_vs_float": 0.004960834980010986,
+        "ssim": [
+          0.9899725805717136,
+          0.0033831006827592094
+        ],
+        "lpips": [
+          0.01785685255890712,
+          0.006368313586272255
+        ]
+      },
+      {
+        "iso": 200,
+        "model": "float",
+        "psnr_db": [
+          47.22309228472352,
+          0.35670439190197234
+        ],
+        "minus_float_db": [
+          0.0,
+          0.0
+        ],
+        "max_abs_diff_vs_float": 0.0,
+        "ssim": [
+          0.9843165920504111,
+          0.005390629570415846
+        ],
+        "lpips": [
+          0.040537394816055894,
+          0.006694777367775847
+        ]
+      },
+      {
+        "iso": 200,
+        "model": "int8_full",
+        "psnr_db": [
+          46.97305669660124,
+          0.34434656066971636
+        ],
+        "minus_float_db": [
+          -0.2500355881222802,
+          0.016991653367371264
+        ],
+        "max_abs_diff_vs_float": 0.0073604583740234375,
+        "ssim": [
+          0.9832410263020059,
+          0.005488269832088321
+        ],
+        "lpips": [
+          0.04959504050202668,
+          0.012258698693752831
+        ]
+      },
+      {
+        "iso": 200,
+        "model": "int8_inner",
+        "psnr_db": [
+          47.049979086720555,
+          0.34320952290317264
+        ],
+        "minus_float_db": [
+          -0.17311319800296587,
+          0.01507273797995309
+        ],
+        "max_abs_diff_vs_float": 0.005625277757644653,
+        "ssim": [
+          0.9835034577507287,
+          0.005415454273579157
+        ],
+        "lpips": [
+          0.044593306025490165,
+          0.00908694093352297
+        ]
+      },
+      {
+        "iso": 2500,
+        "model": "float",
+        "psnr_db": [
+          44.79512626218429,
+          0.3661796563537008
+        ],
+        "minus_float_db": [
+          0.0,
+          0.0
+        ],
+        "max_abs_diff_vs_float": 0.0,
+        "ssim": [
+          0.9734968603983029,
+          0.008177465173522443
+        ],
+        "lpips": [
+          0.08024858892895281,
+          0.016191878872317326
+        ]
+      },
+      {
+        "iso": 2500,
+        "model": "int8_full",
+        "psnr_db": [
+          44.626185041025934,
+          0.3479960946092083
+        ],
+        "minus_float_db": [
+          -0.16894122115835586,
+          0.021724678409338918
+        ],
+        "max_abs_diff_vs_float": 0.006676137447357178,
+        "ssim": [
+          0.9721885146448146,
+          0.008119282915137192
+        ],
+        "lpips": [
+          0.08499324414879084,
+          0.018308488599561957
+        ]
+      },
+      {
+        "iso": 2500,
+        "model": "int8_inner",
+        "psnr_db": [
+          44.68576926305442,
+          0.35592462778144157
+        ],
+        "minus_float_db": [
+          -0.10935699912987218,
+          0.010440999222977606
+        ],
+        "max_abs_diff_vs_float": 0.0055699944496154785,
+        "ssim": [
+          0.9725992590452572,
+          0.008166145977807095
+        ],
+        "lpips": [
+          0.08202894660644233,
+          0.017175562244968398
+        ]
+      }
+    ],
+    "latency_cpu": {
+      "float": {
+        "ms": [
+          723.8270899862982,
+          12.65897426244641
+        ],
+        "runs": [
+          741.7967000510544,
+          731.4034000737593,
+          726.5534999314696,
+          731.6851000068709,
+          712.5709999818355,
+          734.3949999194592,
+          709.3663000268862,
+          719.5394999580458,
+          701.5600999584422,
+          729.4002999551594
+        ]
+      },
+      "int8_full": {
+        "ms": [
+          460.34394000889733,
+          22.393507519753115
+        ],
+        "runs": [
+          521.7344000702724,
+          446.79959991481155,
+          454.06730007380247,
+          455.1276999991387,
+          459.5546000637114,
+          444.1609000787139,
+          454.534399905242,
+          446.27309998031706,
+          460.5652999598533,
+          460.62210004311055
+        ],
+        "speedup": [
+          1.572361504253338,
+          0.08128083232974345
+        ]
+      },
+      "int8_inner": {
+        "ms": [
+          472.74600001983345,
+          23.97930898307613
+        ],
+        "runs": [
+          538.9076999854296,
+          468.3818999910727,
+          466.6924000484869,
+          464.6570000331849,
+          457.4184000957757,
+          464.9384000804275,
+          467.98479999415576,
+          477.91520005557686,
+          457.0734999142587,
+          463.4906999999657
+        ],
+        "speedup": [
+          1.5311120346992486,
+          0.0821500019252473
+        ]
+      }
+    }
+  },
+  "tests": {
+    "count": 28,
+    "files": [
+      "tests/test_isp.py",
+      "tests/test_partB.py",
+      "tests/test_quant.py"
+    ],
+    "text": "28 pytest tests (uv run python -m pytest -q tests): 28 passed on the Windows workstation, 2026-11-30, with the optional colour-demosaicing package installed (without it, the MHC cross-check skips and 27 pass)."
+  }
+}

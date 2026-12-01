@@ -1,0 +1,515 @@
+
+pytorch
+2.14.0+cpu:•Ø
+†
+x
+val_3
+val_7
+val_11
+val_11slice_1node_slice_1"SliceJ;
+	namespace.: __main__.Denoiser/slice_1: aten.slice.TensorJL
+pkg.torch.onnx.class_hierarchy*['__main__.Denoiser', 'aten.slice.Tensor']Jâ
+pkg.torch.onnx.fx_nodeo%slice_1 : [num_users=1] = call_function[target=torch.ops.aten.slice.Tensor](args = (%x, 1, 0, 4), kwargs = {})J-
+pkg.torch.onnx.name_scopes['', 'slice_1']Jò
+pkg.torch.onnx.stack_tracezFile "C:\Users\jknap\PycharmProjects\EE513\Project 2\p2_partB.py", line 157, in forward
+    return x[:, :4] - self.body(x)
+≥	
+x
+body.0.weight
+body.0.biasconv2dnode_conv2d"Conv*
+kernel_shape@@†*
+group†*
+auto_pad"NOTSET†*
+	dilations@@†*
+strides@@†*
+pads@@@@†Jé
+	namespaceÄ: __main__.Denoiser/body: torch.nn.modules.container.Sequential/body.0: torch.nn.modules.conv.Conv2d/conv2d: aten.conv2d.defaultJó
+pkg.torch.onnx.class_hierarchyu['__main__.Denoiser', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']J¥
+pkg.torch.onnx.fx_nodeô%conv2d : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%x, %p_body_0_weight, %p_body_0_bias, [1, 1], [1, 1]), kwargs = {})J>
+pkg.torch.onnx.name_scopes ['', 'body', 'body.0', 'conv2d']Jﬂ
+pkg.torch.onnx.stack_trace¿File "C:\Users\jknap\PycharmProjects\EE513\Project 2\p2_partB.py", line 157, in forward
+    return x[:, :4] - self.body(x)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\conv.py", line 565, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+Í
+conv2drelu	node_relu"ReluJé
+	namespaceÄ: __main__.Denoiser/body: torch.nn.modules.container.Sequential/body.1: torch.nn.modules.activation.ReLU/relu: aten.relu.defaultJô
+pkg.torch.onnx.class_hierarchyw['__main__.Denoiser', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.activation.ReLU', 'aten.relu.default']JÉ
+pkg.torch.onnx.fx_nodei%relu : [num_users=1] = call_function[target=torch.ops.aten.relu.default](args = (%conv2d,), kwargs = {})J<
+pkg.torch.onnx.name_scopes['', 'body', 'body.1', 'relu']J◊
+pkg.torch.onnx.stack_trace∏File "C:\Users\jknap\PycharmProjects\EE513\Project 2\p2_partB.py", line 157, in forward
+    return x[:, :4] - self.body(x)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\activation.py", line 143, in forward
+    return F.relu(input, inplace=self.inplace)
+√	
+relu
+body.2.weight
+body.2.biasconv2d_1node_conv2d_1"Conv*
+kernel_shape@@†*
+group†*
+auto_pad"NOTSET†*
+	dilations@@†*
+strides@@†*
+pads@@@@†Jê
+	namespaceÇ: __main__.Denoiser/body: torch.nn.modules.container.Sequential/body.2: torch.nn.modules.conv.Conv2d/conv2d_1: aten.conv2d.defaultJó
+pkg.torch.onnx.class_hierarchyu['__main__.Denoiser', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jπ
+pkg.torch.onnx.fx_nodeû%conv2d_1 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%relu, %p_body_2_weight, %p_body_2_bias, [1, 1], [1, 1]), kwargs = {})J@
+pkg.torch.onnx.name_scopes"['', 'body', 'body.2', 'conv2d_1']Jﬂ
+pkg.torch.onnx.stack_trace¿File "C:\Users\jknap\PycharmProjects\EE513\Project 2\p2_partB.py", line 157, in forward
+    return x[:, :4] - self.body(x)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\conv.py", line 565, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+¯
+conv2d_1relu_1node_relu_1"ReluJê
+	namespaceÇ: __main__.Denoiser/body: torch.nn.modules.container.Sequential/body.3: torch.nn.modules.activation.ReLU/relu_1: aten.relu.defaultJô
+pkg.torch.onnx.class_hierarchyw['__main__.Denoiser', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.activation.ReLU', 'aten.relu.default']Já
+pkg.torch.onnx.fx_nodem%relu_1 : [num_users=1] = call_function[target=torch.ops.aten.relu.default](args = (%conv2d_1,), kwargs = {})J>
+pkg.torch.onnx.name_scopes ['', 'body', 'body.3', 'relu_1']J◊
+pkg.torch.onnx.stack_trace∏File "C:\Users\jknap\PycharmProjects\EE513\Project 2\p2_partB.py", line 157, in forward
+    return x[:, :4] - self.body(x)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\activation.py", line 143, in forward
+    return F.relu(input, inplace=self.inplace)
+«	
+relu_1
+body.4.weight
+body.4.biasconv2d_2node_conv2d_2"Conv*
+kernel_shape@@†*
+group†*
+auto_pad"NOTSET†*
+	dilations@@†*
+strides@@†*
+pads@@@@†Jê
+	namespaceÇ: __main__.Denoiser/body: torch.nn.modules.container.Sequential/body.4: torch.nn.modules.conv.Conv2d/conv2d_2: aten.conv2d.defaultJó
+pkg.torch.onnx.class_hierarchyu['__main__.Denoiser', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jª
+pkg.torch.onnx.fx_node†%conv2d_2 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%relu_1, %p_body_4_weight, %p_body_4_bias, [1, 1], [1, 1]), kwargs = {})J@
+pkg.torch.onnx.name_scopes"['', 'body', 'body.4', 'conv2d_2']Jﬂ
+pkg.torch.onnx.stack_trace¿File "C:\Users\jknap\PycharmProjects\EE513\Project 2\p2_partB.py", line 157, in forward
+    return x[:, :4] - self.body(x)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\conv.py", line 565, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+¯
+conv2d_2relu_2node_relu_2"ReluJê
+	namespaceÇ: __main__.Denoiser/body: torch.nn.modules.container.Sequential/body.5: torch.nn.modules.activation.ReLU/relu_2: aten.relu.defaultJô
+pkg.torch.onnx.class_hierarchyw['__main__.Denoiser', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.activation.ReLU', 'aten.relu.default']Já
+pkg.torch.onnx.fx_nodem%relu_2 : [num_users=1] = call_function[target=torch.ops.aten.relu.default](args = (%conv2d_2,), kwargs = {})J>
+pkg.torch.onnx.name_scopes ['', 'body', 'body.5', 'relu_2']J◊
+pkg.torch.onnx.stack_trace∏File "C:\Users\jknap\PycharmProjects\EE513\Project 2\p2_partB.py", line 157, in forward
+    return x[:, :4] - self.body(x)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\activation.py", line 143, in forward
+    return F.relu(input, inplace=self.inplace)
+«	
+relu_2
+body.6.weight
+body.6.biasconv2d_3node_conv2d_3"Conv*
+kernel_shape@@†*
+group†*
+auto_pad"NOTSET†*
+	dilations@@†*
+strides@@†*
+pads@@@@†Jê
+	namespaceÇ: __main__.Denoiser/body: torch.nn.modules.container.Sequential/body.6: torch.nn.modules.conv.Conv2d/conv2d_3: aten.conv2d.defaultJó
+pkg.torch.onnx.class_hierarchyu['__main__.Denoiser', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jª
+pkg.torch.onnx.fx_node†%conv2d_3 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%relu_2, %p_body_6_weight, %p_body_6_bias, [1, 1], [1, 1]), kwargs = {})J@
+pkg.torch.onnx.name_scopes"['', 'body', 'body.6', 'conv2d_3']Jﬂ
+pkg.torch.onnx.stack_trace¿File "C:\Users\jknap\PycharmProjects\EE513\Project 2\p2_partB.py", line 157, in forward
+    return x[:, :4] - self.body(x)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\conv.py", line 565, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+¯
+conv2d_3relu_3node_relu_3"ReluJê
+	namespaceÇ: __main__.Denoiser/body: torch.nn.modules.container.Sequential/body.7: torch.nn.modules.activation.ReLU/relu_3: aten.relu.defaultJô
+pkg.torch.onnx.class_hierarchyw['__main__.Denoiser', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.activation.ReLU', 'aten.relu.default']Já
+pkg.torch.onnx.fx_nodem%relu_3 : [num_users=1] = call_function[target=torch.ops.aten.relu.default](args = (%conv2d_3,), kwargs = {})J>
+pkg.torch.onnx.name_scopes ['', 'body', 'body.7', 'relu_3']J◊
+pkg.torch.onnx.stack_trace∏File "C:\Users\jknap\PycharmProjects\EE513\Project 2\p2_partB.py", line 157, in forward
+    return x[:, :4] - self.body(x)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\activation.py", line 143, in forward
+    return F.relu(input, inplace=self.inplace)
+«	
+relu_3
+body.8.weight
+body.8.biasconv2d_4node_conv2d_4"Conv*
+kernel_shape@@†*
+group†*
+auto_pad"NOTSET†*
+	dilations@@†*
+strides@@†*
+pads@@@@†Jê
+	namespaceÇ: __main__.Denoiser/body: torch.nn.modules.container.Sequential/body.8: torch.nn.modules.conv.Conv2d/conv2d_4: aten.conv2d.defaultJó
+pkg.torch.onnx.class_hierarchyu['__main__.Denoiser', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jª
+pkg.torch.onnx.fx_node†%conv2d_4 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%relu_3, %p_body_8_weight, %p_body_8_bias, [1, 1], [1, 1]), kwargs = {})J@
+pkg.torch.onnx.name_scopes"['', 'body', 'body.8', 'conv2d_4']Jﬂ
+pkg.torch.onnx.stack_trace¿File "C:\Users\jknap\PycharmProjects\EE513\Project 2\p2_partB.py", line 157, in forward
+    return x[:, :4] - self.body(x)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\conv.py", line 565, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+¯
+conv2d_4relu_4node_relu_4"ReluJê
+	namespaceÇ: __main__.Denoiser/body: torch.nn.modules.container.Sequential/body.9: torch.nn.modules.activation.ReLU/relu_4: aten.relu.defaultJô
+pkg.torch.onnx.class_hierarchyw['__main__.Denoiser', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.activation.ReLU', 'aten.relu.default']Já
+pkg.torch.onnx.fx_nodem%relu_4 : [num_users=1] = call_function[target=torch.ops.aten.relu.default](args = (%conv2d_4,), kwargs = {})J>
+pkg.torch.onnx.name_scopes ['', 'body', 'body.9', 'relu_4']J◊
+pkg.torch.onnx.stack_trace∏File "C:\Users\jknap\PycharmProjects\EE513\Project 2\p2_partB.py", line 157, in forward
+    return x[:, :4] - self.body(x)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\activation.py", line 143, in forward
+    return F.relu(input, inplace=self.inplace)
+Õ	
+relu_4
+body.10.weight
+body.10.biasconv2d_5node_conv2d_5"Conv*
+kernel_shape@@†*
+group†*
+auto_pad"NOTSET†*
+	dilations@@†*
+strides@@†*
+pads@@@@†Jë
+	namespaceÉ: __main__.Denoiser/body: torch.nn.modules.container.Sequential/body.10: torch.nn.modules.conv.Conv2d/conv2d_5: aten.conv2d.defaultJó
+pkg.torch.onnx.class_hierarchyu['__main__.Denoiser', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']JΩ
+pkg.torch.onnx.fx_node¢%conv2d_5 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%relu_4, %p_body_10_weight, %p_body_10_bias, [1, 1], [1, 1]), kwargs = {})JA
+pkg.torch.onnx.name_scopes#['', 'body', 'body.10', 'conv2d_5']Jﬂ
+pkg.torch.onnx.stack_trace¿File "C:\Users\jknap\PycharmProjects\EE513\Project 2\p2_partB.py", line 157, in forward
+    return x[:, :4] - self.body(x)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\conv.py", line 565, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+˙
+conv2d_5relu_5node_relu_5"ReluJë
+	namespaceÉ: __main__.Denoiser/body: torch.nn.modules.container.Sequential/body.11: torch.nn.modules.activation.ReLU/relu_5: aten.relu.defaultJô
+pkg.torch.onnx.class_hierarchyw['__main__.Denoiser', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.activation.ReLU', 'aten.relu.default']Já
+pkg.torch.onnx.fx_nodem%relu_5 : [num_users=1] = call_function[target=torch.ops.aten.relu.default](args = (%conv2d_5,), kwargs = {})J?
+pkg.torch.onnx.name_scopes!['', 'body', 'body.11', 'relu_5']J◊
+pkg.torch.onnx.stack_trace∏File "C:\Users\jknap\PycharmProjects\EE513\Project 2\p2_partB.py", line 157, in forward
+    return x[:, :4] - self.body(x)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\activation.py", line 143, in forward
+    return F.relu(input, inplace=self.inplace)
+Õ	
+relu_5
+body.12.weight
+body.12.biasconv2d_6node_conv2d_6"Conv*
+kernel_shape@@†*
+group†*
+auto_pad"NOTSET†*
+	dilations@@†*
+strides@@†*
+pads@@@@†Jë
+	namespaceÉ: __main__.Denoiser/body: torch.nn.modules.container.Sequential/body.12: torch.nn.modules.conv.Conv2d/conv2d_6: aten.conv2d.defaultJó
+pkg.torch.onnx.class_hierarchyu['__main__.Denoiser', 'torch.nn.modules.container.Sequential', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']JΩ
+pkg.torch.onnx.fx_node¢%conv2d_6 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%relu_5, %p_body_12_weight, %p_body_12_bias, [1, 1], [1, 1]), kwargs = {})JA
+pkg.torch.onnx.name_scopes#['', 'body', 'body.12', 'conv2d_6']Jﬂ
+pkg.torch.onnx.stack_trace¿File "C:\Users\jknap\PycharmProjects\EE513\Project 2\p2_partB.py", line 157, in forward
+    return x[:, :4] - self.body(x)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+  File "C:\Users\jknap\PycharmProjects\EE513\.venv\Lib\site-packages\torch\nn\modules\conv.py", line 565, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+à
+slice_1
+conv2d_6ynode_sub_40"SubJ8
+	namespace+: __main__.Denoiser/sub_40: aten.sub.TensorJJ
+pkg.torch.onnx.class_hierarchy(['__main__.Denoiser', 'aten.sub.Tensor']Jé
+pkg.torch.onnx.fx_nodet%sub_40 : [num_users=1] = call_function[target=torch.ops.aten.sub.Tensor](args = (%slice_1, %conv2d_6), kwargs = {})J,
+pkg.torch.onnx.name_scopes['', 'sub_40']Jò
+pkg.torch.onnx.stack_tracezFile "C:\Users\jknap\PycharmProjects\EE513\Project 2\p2_partB.py", line 157, in forward
+    return x[:, :4] - self.body(x)
+main_graph*X Bbody.0.weightj
+locationdenoiser.onnx.dataj
+offset0j
+length9216p*î Bbody.0.biasJÄÕ•¢<@Ö≈<1Ï=:\ZÊ91Å)<Ñâı<
+'ºŒÿ8Èˆ»ΩÈÇL<\“Ωë∆ÒºáÖ;ócÀ<≠Wµª^Ω<àÒ?;≠rßΩ,±ß<Vf‘ªœ%˜<t°∫í¨ç<∑Uîª»>ûΩ–Ô≤∫Aˆ=xè<øè{<∑
+QΩP[={®<*\  Bbody.2.weightj
+locationdenoiser.onnx.dataj
+offset9216j
+length36864p*î Bbody.2.biasJÄjΩ∏ÄñΩ⁄v=( m<–äºP§ΩÑ Ö<5™∆ºº¸dΩñıì<OÁ∫G·=Ij(Ω4Ω“˘}<„Ö∏<·S=™,=xºé˚´ªQ˙Å<dµ‹;5âÍºL!<NÕ∏ºE1rºB˝ÉºπΩPìºD‰ΩSKú<”ç
+=*]  Bbody.4.weightj
+locationdenoiser.onnx.dataj
+offset46080j
+length36864p*î Bbody.4.biasJÄ†˝:}ÇΩIÁê<8ﬁ‘ªèa≤<Å—ºÒòLΩÌ$ˆ∫ 1Î:ŒHë;ÜU=,.;ªç’;$<](,={Ô\∫R_<ëÛ≥ºGœ“<-ÚΩc"Ö<ßÑ9º¸¯Ø<UÒaºu]ΩT{<9 W<ZˆJ<∆F¡º5
+ ;îJc<ä;è;*]  Bbody.6.weightj
+locationdenoiser.onnx.dataj
+offset82944j
+length36864p*î Bbody.6.biasJÄ∫>[ΩØDΩÌ=
+`Ωà$/<Êæº√Ü¡<òO7=t¶QΩ∑¬<ˆVΩÀÜ69!'<∫‡TΩ¯àNΩΩVº°à7∫8N4ºi©<˘ΩJ"`<µºÌ<ﬂ∫=…◊Sº2tºz[ªéyè;6sºäΩ$Â<¡\^;¶Ê—º*^  Bbody.8.weightj
+locationdenoiser.onnx.dataj
+offset119808j
+length36864p*î Bbody.8.biasJÄ©…PΩ$àºozı<∂≤NΩ`QQΩ˜==˙—˚;»ŒCΩ≈•aΩ©Õ=˜ïZ=.¢6=7∏Oº—”]º√ºB≠î<Cù´<≥˚Ñ<ƒc[;èL∂;≠Å ΩvSêΩí¢ºüó;êîÇ<ñ|Ω6i÷;ûÜdΩˇó¡<rƒÚ<∫ïºYÚ†<*_  Bbody.10.weightj
+locationdenoiser.onnx.dataj
+offset156672j
+length36864p*ï Bbody.10.biasJÄl#<‹±∆<Ñs=™∏Ω/£<VkΩ\øSΩËı=|Û£ªc#[Ω§øPΩ|≤<†ùÆºZ˛<Õ9ÓºmΩsHª<´\ü<§J+;cåΩxP< :‡<°qΩb>%Ωèè ª‘u•;!…;u'wΩãkñ<éâ'Ω’Î"ΩƒsOº*^ Bbody.12.weightj
+locationdenoiser.onnx.dataj
+offset193536j
+length4608p*$Bbody.12.biasJ∑nu<9A^∫CSMºYª*Bval_3J        *Bval_7J       *Bval_11J       Z√
+x
+
+
+
+h
+w"=
+/pkg.torch.export.graph_signature.InputSpec.kind
+USER_INPUT"=
+5pkg.torch.export.graph_signature.InputSpec.persistentNone"&
+!pkg.torch.onnx.original_node_namexbã
+y
+
+
+
+h
+w"?
+0pkg.torch.export.graph_signature.OutputSpec.kindUSER_OUTPUT"+
+!pkg.torch.onnx.original_node_namesub_40j⁄
+body.0.weight
+
+ 
+
+
+"<
+/pkg.torch.export.graph_signature.InputSpec.kind	PARAMETER"=
+5pkg.torch.export.graph_signature.InputSpec.persistentNone"4
+!pkg.torch.onnx.original_node_namep_body_0_weightj 
+body.0.bias
+
+
+ "<
+/pkg.torch.export.graph_signature.InputSpec.kind	PARAMETER"=
+5pkg.torch.export.graph_signature.InputSpec.persistentNone"2
+!pkg.torch.onnx.original_node_namep_body_0_biasj⁄
+body.2.weight
+
+ 
+ 
+
+"<
+/pkg.torch.export.graph_signature.InputSpec.kind	PARAMETER"=
+5pkg.torch.export.graph_signature.InputSpec.persistentNone"4
+!pkg.torch.onnx.original_node_namep_body_2_weightj 
+body.2.bias
+
+
+ "<
+/pkg.torch.export.graph_signature.InputSpec.kind	PARAMETER"=
+5pkg.torch.export.graph_signature.InputSpec.persistentNone"2
+!pkg.torch.onnx.original_node_namep_body_2_biasj⁄
+body.4.weight
+
+ 
+ 
+
+"<
+/pkg.torch.export.graph_signature.InputSpec.kind	PARAMETER"=
+5pkg.torch.export.graph_signature.InputSpec.persistentNone"4
+!pkg.torch.onnx.original_node_namep_body_4_weightj 
+body.4.bias
+
+
+ "<
+/pkg.torch.export.graph_signature.InputSpec.kind	PARAMETER"=
+5pkg.torch.export.graph_signature.InputSpec.persistentNone"2
+!pkg.torch.onnx.original_node_namep_body_4_biasj⁄
+body.6.weight
+
+ 
+ 
+
+"<
+/pkg.torch.export.graph_signature.InputSpec.kind	PARAMETER"=
+5pkg.torch.export.graph_signature.InputSpec.persistentNone"4
+!pkg.torch.onnx.original_node_namep_body_6_weightj 
+body.6.bias
+
+
+ "<
+/pkg.torch.export.graph_signature.InputSpec.kind	PARAMETER"=
+5pkg.torch.export.graph_signature.InputSpec.persistentNone"2
+!pkg.torch.onnx.original_node_namep_body_6_biasj⁄
+body.8.weight
+
+ 
+ 
+
+"<
+/pkg.torch.export.graph_signature.InputSpec.kind	PARAMETER"=
+5pkg.torch.export.graph_signature.InputSpec.persistentNone"4
+!pkg.torch.onnx.original_node_namep_body_8_weightj 
+body.8.bias
+
+
+ "<
+/pkg.torch.export.graph_signature.InputSpec.kind	PARAMETER"=
+5pkg.torch.export.graph_signature.InputSpec.persistentNone"2
+!pkg.torch.onnx.original_node_namep_body_8_biasj‹
+body.10.weight
+
+ 
+ 
+
+"<
+/pkg.torch.export.graph_signature.InputSpec.kind	PARAMETER"=
+5pkg.torch.export.graph_signature.InputSpec.persistentNone"5
+!pkg.torch.onnx.original_node_namep_body_10_weightjÃ
+body.10.bias
+
+
+ "<
+/pkg.torch.export.graph_signature.InputSpec.kind	PARAMETER"=
+5pkg.torch.export.graph_signature.InputSpec.persistentNone"3
+!pkg.torch.onnx.original_node_namep_body_10_biasj‹
+body.12.weight
+
+
+ 
+
+"<
+/pkg.torch.export.graph_signature.InputSpec.kind	PARAMETER"=
+5pkg.torch.export.graph_signature.InputSpec.persistentNone"5
+!pkg.torch.onnx.original_node_namep_body_12_weightjÃ
+body.12.bias
+
+
+"<
+/pkg.torch.export.graph_signature.InputSpec.kind	PARAMETER"=
+5pkg.torch.export.graph_signature.InputSpec.persistentNone"3
+!pkg.torch.onnx.original_node_namep_body_12_biasjX
+val_3
+
+
+"C
+$pkg.onnxscript.optimizer.folded_from['val_0', 'val_1', 'val_2']jX
+val_7
+
+
+"C
+$pkg.onnxscript.optimizer.folded_from['val_4', 'val_5', 'val_6']jZ
+val_11
+
+
+"D
+$pkg.onnxscript.optimizer.folded_from['val_10', 'val_8', 'val_9']j#
+slice_1
+
+
+
+h
+wj"
+conv2d
+
+
+ 
+h
+wj 
+relu
+
+
+ 
+h
+wj$
+conv2d_1
+
+
+ 
+h
+wj"
+relu_1
+
+
+ 
+h
+wj$
+conv2d_2
+
+
+ 
+h
+wj"
+relu_2
+
+
+ 
+h
+wj$
+conv2d_3
+
+
+ 
+h
+wj"
+relu_3
+
+
+ 
+h
+wj$
+conv2d_4
+
+
+ 
+h
+wj"
+relu_4
+
+
+ 
+h
+wj$
+conv2d_5
+
+
+ 
+h
+wj"
+relu_5
+
+
+ 
+h
+wj$
+conv2d_6
+
+
+
+h
+wÇî
+0pkg.torch.export.ExportedProgram.graph_signatureﬂ
+# inputs
+p_body_0_weight: PARAMETER target='body.0.weight'
+p_body_0_bias: PARAMETER target='body.0.bias'
+p_body_2_weight: PARAMETER target='body.2.weight'
+p_body_2_bias: PARAMETER target='body.2.bias'
+p_body_4_weight: PARAMETER target='body.4.weight'
+p_body_4_bias: PARAMETER target='body.4.bias'
+p_body_6_weight: PARAMETER target='body.6.weight'
+p_body_6_bias: PARAMETER target='body.6.bias'
+p_body_8_weight: PARAMETER target='body.8.weight'
+p_body_8_bias: PARAMETER target='body.8.bias'
+p_body_10_weight: PARAMETER target='body.10.weight'
+p_body_10_bias: PARAMETER target='body.10.bias'
+p_body_12_weight: PARAMETER target='body.12.weight'
+p_body_12_bias: PARAMETER target='body.12.bias'
+x: USER_INPUT
+
+# outputs
+sub_40: USER_OUTPUT
+Ç]
+2pkg.torch.export.ExportedProgram.range_constraints'{s53: VR[0, int_oo], s0: VR[0, int_oo]}B
+ 
