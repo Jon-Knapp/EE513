@@ -8,8 +8,8 @@ processor. Each project has its own README with results, method and reproduction
 
 | Project | What it does | Report | Details |
 |---|---|---|---|
-| **1. Characterize Your Camera** | Geometry, sharpness (MTF), noise, dynamic range and color of the camera, each with an uncertainty; the 0.5× ultra-wide's geometry as an extension | [notebook](Project%201/Project%201%20Report%20IEEE.ipynb), [PDF](Project%201/Project%201%20Report%20IEEEv7.pdf) | [`Project 1/README.md`](Project%201/README.md) |
-| **2. An Image Signal Processor From Raw** | A raw-to-display pipeline driven by Project 1's constants, a learned denoiser trained on the measured noise model and deployed through ONNX, stage ablations, and an object-detector comparison | [notebook](Project%202/Project%202%20Report%20IEEE.ipynb), [PDF](Project%202/Project_2_Report_IEEE.pdf), [demo video](https://youtu.be/nVpjgJC9rr0) | [`Project 2/README.md`](Project%202/README.md) |
+| [**1. Characterize Your Camera**](Project%201) | Geometry, sharpness (MTF), noise, dynamic range and color of the camera, each with an uncertainty; the 0.5× ultra-wide's geometry as an extension | [notebook](Project%201/Project%201%20Report%20IEEE.ipynb), [PDF](Project%201/Project%201%20Report%20IEEEv7.pdf) | [`Project 1/README.md`](Project%201/README.md) |
+| [**2. An Image Signal Processor From Raw**](Project%202) | A raw-to-display pipeline driven by Project 1's constants, a learned denoiser trained on the measured noise model and deployed through ONNX, stage ablations, and an object-detector comparison | [notebook](Project%202/Project%202%20Report%20IEEE.ipynb), [PDF](Project%202/Project_2_Report_IEEE.pdf), [demo video](https://youtu.be/nVpjgJC9rr0) | [`Project 2/README.md`](Project%202/README.md) |
 | **3. An Applied Imaging System** | In progress: checking circuit-board assembly from a photograph. So far, the proposal and the KiCad test boards | — | [`Project 3/`](Project%203) |
 
 ## Headline results
